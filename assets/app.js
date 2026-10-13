@@ -84,7 +84,7 @@ const WT_G = { g: 1, kg: 1000, oz: 28.35, lb: 453.6 };
 const METRIC = new Set(['ml', 'l', 'g', 'kg']);
 
 function parseIng(raw) {
-  const s = String(raw).trim();
+  const s = String(raw).trim().replace(/^(\d+)\s+and\s+(\d+\/\d+)/i, '$1 $2');   // "2 and 1/2 cups" → "2 1/2 cups"
   const m = s.match(QTY_RE);
   if (!m) return { raw: s, qty: null, rest: s };
   const qty = numVal(m[1]);
@@ -234,7 +234,9 @@ function fmtIng(raw, scale = 1, mode = S.units) {
     else primary = amt('g');
   } else {
     primary = original();
-    if (dim === 'vol') alt = metricSrc ? amt('us') : ((dens && !dens.liquid) ? amt('g') : amt('ml'));
+    // the recipe already gives the other measure ("3/4 cup (170g) butter"), so don't add a second one
+    if (/^\s*\([^)]*\d\s*(g|kg|ml|l|oz|cups?|tbsp|tablespoons?)\b/i.test(p.rest)) alt = null;
+    else if (dim === 'vol') alt = metricSrc ? amt('us') : ((dens && !dens.liquid) ? amt('g') : amt('ml'));
     else alt = metricSrc ? (dens ? (dens.liquid ? amt('us') : amt('us')) : amt('oz')) : amt('g');
   }
   const scaledCls = scale !== 1 ? ' class="scaledq"' : '';
@@ -909,28 +911,57 @@ function saveMine(r) {
 /* ------------------------------------------------------------- import */
 /* Turns a recipe copied from a website (schema.org JSON-LD, or plain pasted text)
    into an editor draft, with steps auto-linked to the ingredients they mention. */
-const strip = s => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;|&#8217;/g, "'").replace(/&quot;|&#8220;|&#8221;/g, '"').replace(/\s+/g, ' ').trim();
+const ENT = { nbsp: ' ', amp: '&', quot: '"', apos: "'", rsquo: "'", lsquo: "'", rdquo: '"', ldquo: '"', ndash: '–', mdash: '—', deg: '°', times: '×', frac12: '½', frac14: '¼', frac34: '¾', hellip: '…', eacute: 'é', lt: '<', gt: '>' };
+const unent = s => String(s ?? '').replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d)).replace(/&([a-z]+\d*);/gi, (m, n) => ENT[n.toLowerCase()] ?? m);
+const strip = s => unent(String(s ?? '').replace(/<[^>]+>/g, ' ')).replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, ' ').trim();
 const STOP = new Set('cup cups tbsp tsp teaspoon teaspoons tablespoon tablespoons large small medium chopped minced diced sliced fresh freshly ground grated whole packed light dark finely coarsely plus more about optional divided softened melted room temperature cold warm hot pieces piece inch inches into each some other taste and the for with or of to'.split(' '));
+const FAMILY = [[/cheddar|parmesan|mozzarella|swiss|feta|ricotta|gouda|provolone|monterey|colby|asiago|gruyere/, ['cheese', 'cheeses']],
+  [/chicken|beef|pork|turkey|veal|lamb|sausage|bacon|ham\b/, ['meat']], [/linguine|spaghetti|penne|macaroni|fettuccine|rotini|shells|noodles|rigatoni/, ['pasta']],
+  [/sugar|honey|syrup/, ['sweetener']], [/flour|baking soda|baking powder|salt|cinnamon|nutmeg|cornstarch/, ['dry ingredients']],
+  [/milk|cream|egg|oil|vanilla|water|buttermilk|juice/, ['wet ingredients']], [/salt|pepper/, ['season', 'seasoning', 'seasonings']]];
 function ingKeys(raw) {
-  const name = norm(parseIng(raw).rest || raw).replace(/\([^)]*\)/g, ' ').split(/,| - | – /)[0];
+  const full = norm(parseIng(raw).rest || raw).replace(/\([^)]*\)/g, ' ');
+  const name = full.split(/,| - | – /)[0];
   const words = name.split(/[^a-z]+/).filter(w => w.length > 2 && !STOP.has(w));
   const keys = new Set(words);
-  words.forEach(w => { if (w.endsWith('es')) keys.add(w.slice(0, -2)); if (w.endsWith('s')) keys.add(w.slice(0, -1)); });
-  return [...keys];
+  words.forEach(w => { if (w.endsWith('es')) keys.add(w.slice(0, -2)); if (w.endsWith('s')) keys.add(w.slice(0, -1)); else keys.add(w + 's'); });
+  FAMILY.forEach(([re, extra]) => { if (re.test(name)) extra.forEach(k => keys.add(k)); });
+  const head = words[words.length - 1] || '';
+  return { keys: [...keys], head, phrase: words.join(' ') };
+}
+/* How strongly an ingredient is mentioned in a step: whole phrase > head noun > other words.
+   Words shared by several ingredients ("sauce", "potato") count for less than distinctive ones ("alfredo"). */
+function mentionScore(k, low, df) {
+  const has = w => w && new RegExp('\\b' + w.replace(/[^a-z ]/g, '') + '\\b').test(low);
+  const wt = w => 1 / Math.max(1, (df && df.get(w)) || 1);
+  let sc = 0;
+  if (k.phrase.includes(' ') && has(k.phrase)) sc += 5;
+  const heads = [k.head, k.head + 's', k.head.endsWith('s') ? k.head.slice(0, -1) : ''];
+  const hh = heads.find(has);
+  if (hh) sc += 3 * wt(hh);
+  const seen = new Set(heads);
+  k.keys.forEach(w => { if (!seen.has(w) && has(w)) sc += 2 * wt(w); });
+  return sc;
 }
 function guessBake(steps) {
-  const T = /(\d{3})\s*(?:°|º|degrees)?\s*([FC])\b/i, T2 = /(\d{3})\s*(?:°|º)/;
-  const anyTemp = steps.map(s => s.match(T) || s.match(T2)).find(Boolean);
-  for (const t of steps) {
-    if (!/\b(bake|oven|roast)/i.test(t)) continue;
-    const time = t.match(/(\d{1,3})\s*(?:-|to|–)\s*(\d{1,3})\s*min/i) || t.match(/(\d{1,3})\s*min/i);
-    const temp = t.match(T) || t.match(T2) || anyTemp;
+  // oven temperatures only: "190°F" in "until the centre registers 190°F" is a doneness check, not the oven
+  const T = /(\d{3})\s*(?:°|º|degrees)?\s*([FC])\b/gi, T2 = /(\d{3})\s*(?:°|º|degrees)/gi;
+  const ovenTemp = t => { for (const re of [T, T2]) for (const m of t.matchAll(re)) { const u = (m[2] || 'F').toUpperCase(); if (+m[1] >= (u === 'C' ? 120 : 250) && +m[1] <= (u === 'C' ? 290 : 550)) return [m[0], m[1], u]; } return null; };
+  const anyTemp = steps.map(ovenTemp).find(Boolean);
+  // the step that actually says "Bake …" first, then any step that mentions the oven
+  const main = steps.filter(t => /^\W*bake\b|\bbake (for|at|until|uncovered|covered|in)\b|\bbake \d/i.test(t));
+  const rest = steps.filter(t => !main.includes(t) && /\b(bake|oven|roast)/i.test(t));
+  for (const t of [...main, ...rest]) {
+    let time = t.match(/(\d{1,3})\s*(?:-|to|–)\s*(\d{1,3})\s*min/i) || t.match(/(\d{1,3})\s*min/i);
+    const hr = !time && t.match(/\b(\d+(?:\.\d+)?|an?|one)\s*(?:(?:-|to|–)\s*(\d+(?:\.\d+)?)\s*)?(1\/2\s*)?hours?\b/i);
+    if (hr) { const h = x => x == null ? null : Math.round(60 * ((/^(an?|one)$/i.test(x) ? 1 : +x) + (hr[3] ? .5 : 0))); time = [hr[0], h(hr[1]), h(hr[2])]; }
+    const temp = ovenTemp(t) || anyTemp;
     if (!time || !temp) continue;
-    const b = { temp: +temp[1], unit: (temp[2] || 'F').toUpperCase(), min: +time[1], max: +(time[2] || time[1]) };
-    if (b.temp < 100 || b.min > 300) continue;
+    const b = { temp: +temp[1], unit: temp[2], min: +time[1], max: +(time[2] || time[1]) };
+    if (b.min > 300) continue;
     const all = steps.join(' ').toLowerCase();
     const pans = [[/9\s*[x×]\s*13|13\s*[x×]\s*9/, 'rect-13x9'], [/11\s*[x×]\s*7|7\s*[x×]\s*11/, 'rect-11x7'], [/8\s*[x×]\s*8|8-inch square/, 'square-8'], [/9\s*[x×]\s*9|9-inch square/, 'square-9'],
-      [/9\s*[x×]\s*5|loaf/, 'loaf-9'], [/mini muffin/, 'muffin-mini'], [/muffin|cupcake/, 'muffin'], [/bundt|tube pan/, 'bundt-10'], [/springform/, 'springform-9'],
+      [/9\s*[x×]\s*5|loaf (?:pan|tin)/, 'loaf-9'], [/mini muffin/, 'muffin-mini'], [/muffin|cupcake/, 'muffin'], [/bundt|tube pan/, 'bundt-10'], [/springform/, 'springform-9'],
       [/pie (?:plate|dish|pan)|pie shell|pie crust/, 'pie-9'], [/8-inch round|8" round/, 'round-8'], [/9-inch round|9" round|round cake pan/, 'round-9'], [/jelly.?roll/, 'jelly-15x10'], [/baking sheet|cookie sheet|sheet pan/, 'sheet']];
     for (const [re, id] of pans) if (re.test(all)) { b.pan = id; b.count = id.startsWith('muffin') ? 12 : 1; break; }
     return b;
@@ -938,19 +969,44 @@ function guessBake(steps) {
   return null;
 }
 function draftFrom({ title, ingredients, steps, serves, from, notes, category }) {
-  ingredients = ingredients.map(strip).filter(Boolean);
-  steps = steps.map(strip).filter(Boolean);
+  ingredients = ingredients.map(x => strip(x).replace(/\s*\|+\s*$/, '')).filter(Boolean);
+  steps = steps.map(x => strip(x).replace(/^(step\s*)?\d+\s*[.):]\s*/i, '')).filter(Boolean);
   const pre = [];
-  while (steps.length > 1 && pre.length < 3 && /^(preheat|heat (the )?oven|grease|butter (a|an|the)|line (a|an|the)|spray|lightly (grease|oil|butter)|position (a|the) rack)/i.test(steps[0])) pre.push(steps.shift());
+  const PREP = /^(pre-?heat|heat (the )?oven|grease|butter (a|an|the)|line (a|an|the)|spray|lightly (grease|oil|butter)|position (a|the) rack)/i;
+  while (steps.length > 1 && pre.length < 3 && PREP.test(steps[0]) && steps[0].length < 140) pre.push(steps.shift());
   const keys = ingredients.map(ingKeys);
-  const used = new Set(), stepObjs = [];
-  steps.forEach((t, si) => {
-    const low = norm(t), ins = si ? ['s' + (si - 1)] : [];
-    keys.forEach((ks, i) => { if (!used.has(i) && ks.some(k => new RegExp('\\b' + k + '\\b').test(low))) { used.add(i); ins.push('i' + i); } });
-    stepObjs.push({ t, in: ins });
+  const df = new Map();
+  keys.forEach(k => new Set(k.keys).forEach(w => df.set(w, (df.get(w) || 0) + 1)));
+  const lows = steps.map(t => norm(t));
+  // each ingredient goes to the step that mentions it most strongly (earliest on a tie)
+  // a step that repeats the ingredient line itself ("Whisk 1 tablespoon water…") is the strongest signal
+  const lines = ingredients.map(x => norm(x).replace(/\([^)]*\)/g, ' ').split(',')[0].replace(/\s+/g, ' ').trim());
+  const scores = keys.map((k, i) => lows.map(low => mentionScore(k, low, df) + (lines[i].length > 6 && low.includes(lines[i]) ? 8 : 0)));
+  const at = scores.map(row => { let best = -1, bs = 0; row.forEach((sc, si) => { if (sc > bs + 1e-9) { bs = sc; best = si; } }); return best; });
+  // the same ingredient listed twice (vanilla for the cake and again for the frosting): if its step only
+  // mentions it once and an earlier copy already went there, it belongs to the next step that mentions it
+  const count = (w, low) => { const v = [...new Set([w, w + 's', w.replace(/e?s$/, '')])].filter(x => x.length > 2).sort((a, b) => b.length - a.length); return (low.match(new RegExp('\\b(' + v.join('|') + ')\\b', 'g')) || []).length; };
+  keys.forEach((k, i) => {
+    const si = at[i]; if (si < 0) return;
+    const w = [k.head, ...k.keys].find(x => df.get(x) > 1 && count(x, lows[si]) > 0); if (!w) return;
+    const used = s2 => keys.filter((k2, j) => j < i && at[j] === s2 && k2.keys.includes(w)).length;
+    if (used(si) < count(w, lows[si])) return;
+    const later = lows.map((low, s2) => s2).filter(s2 => s2 > si && count(w, lows[s2]) > 0);
+    const free = later.find(s2 => used(s2) < count(w, lows[s2]));
+    at[i] = free ?? (later.length ? later[later.length - 1] : si);
   });
-  const left = ingredients.map((_, i) => i).filter(i => !used.has(i));
-  if (stepObjs.length) stepObjs[0].in.push(...left.map(i => 'i' + i));
+  // "mix all (the) ingredients [except the chips]" takes everything apart from what the except clause names
+  const ALL = /\b(?:all|everything)\b(?: of)?(?: the)? ingredients\b|\bcombine everything\b/;
+  const allStep = lows.findIndex(l => ALL.test(l));
+  if (allStep >= 0) {
+    const ex = (lows[allStep].match(/\b(?:except|but|other than|apart from)\b([^.;]*)/) || [])[1] || '';
+    keys.forEach((k, i) => { if (!(ex && mentionScore(k, ex) > 0)) at[i] = allStep; });
+  }
+  // ingredients no step names: a step that says "remaining/rest of the ingredients", else the last step (usually garnish or seasoning)
+  const restStep = lows.findIndex(l => /\b(remaining|rest of the|other) (the )?ingredients\b|\beverything else\b/.test(l));
+  const fallback = restStep >= 0 ? restStep : Math.max(0, steps.length - 1);
+  const stepObjs = steps.map((t, si) => ({ t, in: si ? ['s' + (si - 1)] : [] }));
+  at.forEach((si, i) => { if (stepObjs.length) stepObjs[si >= 0 ? si : fallback].in.push('i' + i); });
   const bake = guessBake([...pre, ...steps]);
   if (bake) {
     const bi = stepObjs.findIndex(s => /\b(bake|oven)\b/i.test(s.t) && /\d{3}/.test(s.t));
@@ -975,17 +1031,26 @@ function ldSteps(ins) {
   if (ins['@type'] === 'HowToSection') return ldSteps(ins.itemListElement).map((s, i) => i === 0 && ins.name ? `${ins.name}: ${s}` : s);
   return [ins.text || ins.name || ''];
 }
+/* The kind of dish named last in the title wins ("Cookies & Cream Cake" is a cake, "Chicken Pot Pie" a pie). */
+function guessCategory(title, siteCat) {
+  const map = [[/\bcookies?\b|\bsnickerdoodles?\b|\bbiscotti\b|\bshortbread\b/gi, 'Cookies'], [/\b(cup)?cakes?\b|\bcheesecakes?\b/gi, 'Cakes'], [/\bbars?\b|\bsquares?\b|\bbrownies?\b|\bblondies?\b/gi, 'Bars & Squares'],
+    [/\bbreads?\b|\bmuffins?\b|\bscones?\b|\bbiscuits?\b|\bloaf\b|\bchallah\b|\brolls\b|\bbuns?\b/gi, 'Breads & Muffins'], [/\bpancakes?\b|\bwaffles?\b|\bbreakfast\b|\bbrunch\b|\bgranola\b/gi, 'Breakfast'],
+    [/\bpies?\b|\btarts?\b/gi, 'Pies & Tarts'], [/\bfudge\b|\bcandy\b|\btoffee\b|\bbrittle\b|\btruffles?\b/gi, 'Candy & Fudge'], [/\bicing\b|\bfrosting\b|\bglaze\b/gi, 'Icings & Sauces'],
+    [/\bsalads?\b|\bdressing\b|\bvinaigrette\b/gi, 'Salads & Dressings'], [/\bsoups?\b|\bstews?\b|\bchowder\b|\bchili\b/gi, 'Soups & Stews'], [/\bmarinade\b|\bsauce\b|\bgravy\b/gi, 'Sauces & Marinades'],
+    [/\bpasta\b|\bnoodles?\b|\bspaghetti\b|\blasagna\b|\brice\b|\brisotto\b|\bmac(aroni)?\b|\bshells\b/gi, 'Pasta & Rice'], [/\bchicken\b|\bturkey\b/gi, 'Chicken & Poultry'],
+    [/\bbeef\b|\bsteak\b|\bmeatballs?\b|\bmeatloaf\b/gi, 'Beef'], [/\bpork\b|\bham\b|\bribs\b/gi, 'Pork'], [/\bsalmon\b|\bfish\b|\bshrimp\b|\bcod\b|\bhalibut\b|\bscallops?\b/gi, 'Fish & Seafood'],
+    [/\bdessert\b|\bpudding\b|\bcrisp\b|\bcobbler\b|\btrifle\b/gi, 'Desserts'], [/\bappeti|\bsnack\b|\bdip\b/gi, 'Appetizers'], [/\bside\b|\bpotato(es)?\b|\bvegetables?\b/gi, 'Sides & Vegetables']];
+  const lastHit = text => { let best = '', at = -1; for (const [re, c] of map) for (const m of String(text || '').matchAll(re)) if (m.index > at) { at = m.index; best = c; } return best; };
+  return lastHit(title) || lastHit(siteCat) || '';
+}
 function draftFromLd(r, url) {
   const host = (() => { try { return new URL(url || r.url).hostname.replace(/^www\./, ''); } catch { return ''; } })();
   const y = Array.isArray(r.recipeYield) ? r.recipeYield[r.recipeYield.length - 1] : r.recipeYield;
   const d = draftFrom({ title: r.name, ingredients: [].concat(r.recipeIngredient || r.ingredients || []), steps: ldSteps(r.recipeInstructions),
-    serves: y ? String(y) : '', from: host || (r.author && (r.author.name || r.author[0]?.name)) || '',
+    serves: y ? String(y).replace(/^\s*(serves|makes|yields?)\s*:?\s*/i, '') : '', from: host || (r.author && (r.author.name || r.author[0]?.name)) || '',
     notes: url || r.url ? ['Source: ' + (url || r.url)] : [] });
   const cat = strip([].concat(r.recipeCategory || [])[0] || '');
-  const map = [[/cookie/i, 'Cookies'], [/cake|cupcake/i, 'Cakes'], [/bar|square|brownie/i, 'Bars & Squares'], [/bread|muffin|scone|biscuit/i, 'Breads & Muffins'], [/breakfast|brunch/i, 'Breakfast'], [/dessert/i, 'Desserts'], [/pie|tart/i, 'Pies & Tarts'], [/salad/i, 'Salads & Dressings'], [/soup|stew/i, 'Soups & Stews'], [/side/i, 'Sides & Vegetables'], [/appeti|snack/i, 'Appetizers']];
-  const text = cat + ' ' + d.title;
-  for (const [re, c] of map) if (re.test(text)) { d.category = c; break; }
-  if (!d.category && /chicken|turkey/i.test(d.title)) d.category = 'Chicken & Poultry';
+  d.category = guessCategory(d.title, cat);
   return d;
 }
 function draftFromText(text) {
@@ -1323,21 +1388,31 @@ function viewEditor(id, prefill, banner) {
 }
 
 /* ------------------------------------------------------------ GitHub */
+/* Opens a pre-filled GitHub issue. GitHub refuses issue links over about 8 KB, so a long recipe is sent
+   as a compressed code (the same one share links use) that the approval Action unpacks. */
 async function openIssue(r, isFix) {
+  // open the tab straight away, while the click still counts: phones block pop-ups opened after a wait
+  const w = window.open('about:blank', '_blank');
   const json = JSON.stringify(r, null, 1);
   const title = `${isFix ? 'Recipe fix' : 'Recipe'}: ${r.title}`;
   const intro = `<!-- cookbook-recipe -->\n${isFix ? 'Correction to an existing recipe' : 'New recipe'} submitted from the cookbook site. The block below is read automatically — please leave it as is.\n\n`;
-  const body = intro + '```json\n' + json + '\n```\n';
   const base = `https://github.com/${CFG.repo}/issues/new`;
-  let url = `${base}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
-  if (url.length > 7800) {
-    await copyText('```json\n' + json + '\n```');
-    url = `${base}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(intro + '(Paste here — the recipe was copied to your clipboard.)\n')}`;
-    window.open(url, '_blank', 'noopener');
-    return 'This recipe is long, so it was copied to your clipboard. Paste it into the GitHub page that just opened, then press “Create”.';
+  const link = body => `${base}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+  let url = link(intro + '```json\n' + json + '\n```\n');
+  let note = 'A GitHub page opened with the recipe filled in — press <b>Create</b> (you need a free GitHub account). It’s added to the site automatically once approved. Until then it’s saved on this device.';
+  if (url.length > 7500) {
+    const share = await shareUrl(r);
+    const code = share.split('#/shared/')[1];
+    url = link(intro + `[Preview this recipe](${share})\n\n\`\`\`cookbook\n${code}\n\`\`\`\n`);
+    if (url.length > 7500) {
+      await copyText('```json\n' + json + '\n```');
+      url = link(intro + '(Paste here — the recipe was copied to your clipboard.)\n');
+      note = 'This recipe is very long, so it was copied to your clipboard. Paste it into the GitHub page that just opened, then press <b>Create</b>.';
+    }
   }
-  window.open(url, '_blank', 'noopener');
-  return 'A GitHub page opened with the recipe filled in — press <b>Create</b> (you need a free GitHub account). It’s added to the site automatically once approved. Until then it’s saved on this device.';
+  if (w && !w.closed) { try { w.opener = null; } catch { /* ignore */ } w.location.href = url; }
+  else location.href = url;
+  return note;
 }
 function utf8b64(str) { return b64std(new TextEncoder().encode(str)); }
 function b64std(bytes) { let s = ''; for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode(...bytes.subarray(i, i + 0x8000)); return btoa(s); }
@@ -1483,6 +1558,6 @@ async function boot() {
 }
 
 // exposed for tests
-window.__cookbook = { draftFromText, draftFromLd, bookmarkletSource, parseIng, fmtIng, density, usVol, estimate, tempify, recipeBodyHtml, S, panArea };
+window.__cookbook = { draftFrom, draftFromText, draftFromLd, bookmarkletSource, parseIng, fmtIng, density, usVol, estimate, tempify, recipeBodyHtml, S, panArea, guessCategory, openIssue };
 boot();
 })();
