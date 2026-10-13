@@ -316,6 +316,49 @@
   ]
  },
  {
+  "title": "Potato Casserole - Lorene Mittman",
+  "id": "potato-casserole-lorene-mittman",
+  "category": "Casseroles",
+  "pre": [
+   "Preheat oven to 350 F"
+  ],
+  "parts": [
+   {
+    "ingredients": [
+     "1-32oz (900g) pkg. frozen hash brown potatoes",
+     "½ cup melted butter or margarine",
+     "¼ tsp. pepper",
+     "1 cup chopped onions (I fry them in a bit of the butter first)",
+     "1 can cream of chicken soup",
+     "2 cups sour cream",
+     "225g shredded cheddar cheese",
+     "Potato chips"
+    ],
+    "steps": [
+     {
+      "t": "Mix all ingredients except chips and place in a 9x13 baking pan.",
+      "in": [
+       "i1",
+       "i2",
+       "i3",
+       "i4",
+       "i5",
+       "i6",
+       "i0"
+      ]
+     },
+     {
+      "t": "Sprinkle with potato chip crumbs. Bake at 350 for at least an hour, until browned and bubbly.",
+      "in": [
+       "s0",
+       "i7"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "title": "Swiss Meringue Buttercream",
   "id": "swiss-meringue-buttercream",
   "category": "Icings & Sauces",
