@@ -86,9 +86,129 @@
   }
  },
  {
-  "title": "Chicken Broccoli Alfredo Stuffed Shells added by Katelan Shartzer",
-  "id": "chicken-broccoli-alfredo-stuffed-shells-added-by-katelan-shartzer",
+  "id": "challah-bread",
+  "title": "Challah Bread",
+  "category": "Breads & Muffins",
+  "serves": "1 (2-pound) loaf",
+  "from": "thekitchn.com",
+  "parts": [
+   {
+    "ingredients": [
+     "1 cup lukewarm water",
+     "2 teaspoons active dry or instant yeast",
+     "1/4 cup plus 1 pinch granulated sugar, divided",
+     "4 1/2 cups all-purpose flour, plus more as needed",
+     "1 tablespoon kosher salt",
+     "2 large eggs",
+     "1 large egg yolk (reserve the white for the egg wash)",
+     "1/4 cup neutral oil, such as vegetable or canola, plus more for the bowl",
+     "1 large egg white",
+     "1 tablespoon water"
+    ],
+    "steps": [
+     {
+      "t": "Place 1 cup lukewarm water in a small bowl. Sprinkle with 2 teaspoons active dry yeast and 1 pinch of the granulated sugar, and stir to combine. Let sit until you see a thin frothy layer across the top, 5 to 10 minutes. This means that the yeast is active and ready to use. (If you do not see this or if your yeast won't dissolve, it has likely expired and you'll need to purchase new yeast.)",
+      "in": [
+       "i0",
+       "i1",
+       "i2"
+      ]
+     },
+     {
+      "t": "Whisk 4 1/2 cups all-purpose flour, remaining 1/4 cup granulated sugar, and 1 tablespoon kosher salt together in a stand mixer. (Alternatively, use a large bowl and knead by hand.)",
+      "in": [
+       "s0",
+       "i3",
+       "i4"
+      ]
+     },
+     {
+      "t": "Make a well in the center of the flour mixture. Add 2 large eggs, 1 large egg yolk, and 1/4 cup neutral oil to the well. Whisk this mixture to form a slurry, pulling in a little flour from the sides of the bowl.",
+      "in": [
+       "s1",
+       "i5",
+       "i6",
+       "i7"
+      ]
+     },
+     {
+      "t": "Pour the yeast mixture over the egg slurry. Mix everything together with a wooden spoon or flexible spatula until a shaggy dough that is difficult to mix forms.",
+      "in": [
+       "s2"
+      ]
+     },
+     {
+      "t": "Mix with the hook attachment on low speed until a soft, smooth, and tacky dough forms, 6 to 8 minutes. (Alternatively, turn out the dough onto a floured work surface and knead by hand for about 10 minutes.) If the dough seems very sticky 5 minutes into the mixing time, mix in more flour a tablespoon at a time as needed.",
+      "in": [
+       "s3"
+      ]
+     },
+     {
+      "t": "Lightly coat a large bowl with oil. Transfer the dough ball into the bowl and turn to coat in the oil. Cover and let rise in a warm place until doubled in bulk, 1 1/2 to 2 hours.",
+      "in": [
+       "s4"
+      ]
+     },
+     {
+      "t": "Divide the dough into 3 or 6 equal pieces (about 3 or 6 ounces each), depending on the type of braid you'd like to do. Working on a lightly floured work surface, roll each piece of dough into a long rope about 16 inches long. If the ropes shrink as you try to roll them, let them rest for 5 minutes to relax the gluten and then try again.",
+      "in": [
+       "s5"
+      ]
+     },
+     {
+      "t": "Arrange the ropes vertically, then gather and squeeze them together at the very top. If making a 3-stranded challah, braid the ropes together like braiding hair or yarn and squeeze the other ends together when complete. If making a 6-stranded challah, the directions are below in the Recipe Notes.",
+      "in": [
+       "s6"
+      ]
+     },
+     {
+      "t": "Line a baking sheet with parchment paper. Place the braided loaf on top and sprinkle with a little flour. Cover with a kitchen towel and let rise in a warm place away from drafts until puffed and pillowy, about 1 hour. About 20 minutes before baking, heat the oven to 350°F.",
+      "in": [
+       "s7"
+      ]
+     },
+     {
+      "t": "Whisk 1 large egg white and 1 tablespoon water together in a small bowl with a fork. Brush it all over the challah, being sure to get in the cracks and down the sides of the loaf.",
+      "in": [
+       "s8",
+       "i8",
+       "i9"
+      ]
+     },
+     {
+      "t": "Bake, rotating the baking sheet halfway through, until the challah is deeply browned and the center registers at least 190°F, 30 to 35 minutes total. Transfer the challah onto a wire rack and let cool until just barely warm before serving, at least 45 minutes.",
+      "in": [
+       "s9"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Making a 6-Stranded Challah Braid: The name of the game here is \"over two, under one, over two.\" Carry the right-most rope over the two ropes beside it, slip it under the middle rope, and then carry it over the last two ropes. Lay the rope down parallel to the other ropes; it is now the furthest-left strand. Repeat this pattern until you reach the end of the loaf. Try to make your braid as tight as possible. Your braid will start listing to the left as you go; it's ok to lift it up and recenter the loaf if you need to. Once you reach the end, squeeze the ends of the ropes together and tuck them under the loaf.",
+   "At this point, your loaf is fairly long and skinny. If you'd like to make a celebration ring, stretch the loaf a little longer and pull the ends toward each other to create a circle. You can either squeeze the ends together, or if you're feeling adventurous, braid them into a continuous circle.",
+   "If you're making a regular loaf (as pictured), you need to \"plump\" it a little to tighten the ropes into more of a loaf shape. Place your left palm at the end of the braid and your right palm at the top, and gently push the two ends toward each other, just like plumping a pillow in slow motion. Then slip your fingers under the dough along either side and gently lift the dough while cupping it downwards. (This isn't a vital step, so don't worry if you're not sure you did it correctly.)",
+   "Substituting butter: If you don't need to keep a kosher table, you can substitute melted unsalted butter for the oil.",
+   "Storage: Wrap cooled challah tightly in plastic wrap and store at room temperature for up to 5 days, or freeze for up to 2 months.",
+   "Source: https://www.thekitchn.com/how-to-make-challah-bread-181004"
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 30,
+   "max": 35,
+   "pan": "sheet",
+   "count": 1
+  }
+ },
+ {
+  "id": "chicken-broccoli-alfredo-stuffed-shells",
+  "title": "Chicken Broccoli Alfredo Stuffed Shells",
   "category": "Casseroles",
+  "from": "Katelan Shartzer",
+  "pre": [
+   "Pre-heat oven to 350 degrees."
+  ],
   "parts": [
    {
     "ingredients": [
@@ -102,38 +222,158 @@
     ],
     "steps": [
      {
-      "t": "Pre-heat oven to 350 degrees.",
-      "in": [
-       "i3",
-       "i4"
-      ]
-     },
-     {
       "t": "In a large bowl, mix alfredo, chicken, broccoli, and cheeses. Spoon mixture into pasta shells.",
       "in": [
-       "s0",
        "i0",
        "i1",
        "i2",
+       "i3",
+       "i4",
        "i5"
       ]
      },
      {
       "t": "Grease 13 x 9 baking dish with butter or cooking spray. Evenly spread spaghetti sauce on bottom of baking dish. Arrange shells in baking pan. Cover with foil and bake 35 minutes until heated thru.",
       "in": [
-       "s1",
+       "s0",
        "i6"
       ]
      }
     ]
    }
-  ]
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 35,
+   "max": 35,
+   "pan": "rect-13x9",
+   "count": 1
+  }
+ },
+ {
+  "id": "cookies-cream-cake",
+  "title": "Cookies & Cream Cake",
+  "category": "Cakes",
+  "serves": "12",
+  "from": "sallysbakingaddiction.com",
+  "pre": [
+   "Preheat the oven to 350°F (177°C). Generously grease a 9×13-inch cake pan."
+  ],
+  "parts": [
+   {
+    "title": "Cake",
+    "ingredients": [
+     "2 and 1/2 cups (285g) cake flour (spooned & leveled)",
+     "2 teaspoons baking powder",
+     "1/2 teaspoon baking soda",
+     "1 teaspoon salt",
+     "3/4 cup (12 Tbsp; 170g) unsalted butter, softened to room temperature",
+     "1 and 1/2 cups (300g) granulated sugar",
+     "4 large egg whites, at room temperature",
+     "3/4 cup (180g) sour cream, at room temperature",
+     "1 Tablespoon pure vanilla extract",
+     "3/4 cup (180ml) whole milk, at room temperature*",
+     "1 and 1/4 cups chopped Oreos (110g, about 10 whole Oreos)*"
+    ],
+    "steps": [
+     {
+      "t": "Whisk the cake flour, baking powder, baking soda, and salt together. Set aside.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3"
+      ]
+     },
+     {
+      "t": "Using a handheld or stand mixer fitted with a whisk attachment, beat the butter on high speed until smooth and creamy, about 1 minute. Add the sugar and beat on high speed for 2 minutes until creamed together. (Here's a helpful tutorial if you need guidance on how to cream butter and sugar.) Scrape down the sides and up the bottom of the bowl with a silicone spatula as needed. Add the egg whites. Beat on high speed until combined, about 2 minutes. Then beat in the sour cream and vanilla extract. Scrape down the sides and up the bottom of the bowl as needed. Mixture will appear curdled and that's ok. With the mixer on low speed, add the dry ingredients just until incorporated. With the mixer still running on low, slowly pour in the milk until combined. Do not overmix. Whisk it all by hand to make sure there are no lumps at the bottom of the bowl, then fold in the chopped Oreo pieces. Avoid over-mixing.",
+      "in": [
+       "s0",
+       "i4",
+       "i5",
+       "i6",
+       "i7",
+       "i8",
+       "i9",
+       "i10"
+      ]
+     },
+     {
+      "t": "Pour batter into prepared cake pan. Bake for 32–35 minutes or until the cake is baked through. To test for doneness, insert a toothpick into the center of the cake. If it comes out clean, it is done. Allow cake to cool completely in the pan set on a wire rack. The cake must be completely cool before frosting.",
+      "in": [
+       "s1"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Frosting",
+    "ingredients": [
+     "6 ounces (170g) full-fat brick cream cheese, softened to room temperature",
+     "3/4 cup (90g) confectioners' sugar",
+     "1 teaspoon pure vanilla extract",
+     "1 and 1/2 cups (360ml) cold heavy cream or heavy whipping cream",
+     "1 cup chopped Oreos (90g, about 8 whole regular Oreos)*",
+     "optional: mini or regular Oreos for garnish"
+    ],
+    "steps": [
+     {
+      "t": "In a large bowl using a handheld or stand mixer fitted with a whisk attachment, beat the cream cheese on medium speed until creamy, about 1 minute. Scrape down the sides and bottom of the bowl and beat again as needed until completely smooth (no lumps). Add the confectioners' sugar and vanilla extract, and beat on medium speed until combined and completely smooth, at least 2 full minutes. Scrape down the sides and bottom of the bowl and beat again as needed.",
+      "in": [
+       "i0",
+       "i1",
+       "i2"
+      ]
+     },
+     {
+      "t": "Add a few Tablespoons of the cold heavy cream, and beat until the mixture smooths and thins out. Then, with the mixer running on low speed, pour in the remaining cream in a slow and steady stream. After all of the cream has been added, increase the speed to medium-high and whip until stiff peaks form, about 2–4 minutes.",
+      "in": [
+       "s0",
+       "i3"
+      ]
+     },
+     {
+      "t": "If you'd like to pipe any frosting on the cake like I did in the photo above, set aside about 1 cup of frosting. Fold chopped Oreos into remaining frosting (or all of the frosting if you are not piping any of it). Spread onto cooled cake—it will be a thick layer of frosting. I find a small offset spatula is best for frosting 9×13-inch sheet cakes. For the pictured piping, I used a Wilton 1M piping tip and piped a zigzag design around the border.",
+      "in": [
+       "s1",
+       "i4",
+       "i5",
+       "p0"
+      ]
+     },
+     {
+      "t": "Serve immediately or cover and set aside for a few hours before serving. Or cover and refrigerate for up to 1 day, then bring to room temperature before serving. You can definitely serve the cake cold, but many preferred it closer to room temperature. Frosting is sturdy enough at room temperature or in warmer weather for a few hours.",
+      "in": [
+       "s2"
+      ]
+     },
+     {
+      "t": "Cover leftover cake tightly and store in the refrigerator for up to 5 days.",
+      "in": [
+       "s3"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Source: https://sallysbakingaddiction.com/cookies-cream-sheet-cake/"
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 32,
+   "max": 35,
+   "pan": "rect-13x9",
+   "count": 1
+  }
  },
  {
   "title": "Deliciously Moist Chocolate Layer Cake",
   "id": "deliciously-moist-chocolate-layer-cake",
   "category": "Cakes",
-  "serves": "serves 12-16",
+  "serves": "12-16",
   "from": "sallysbakingaddiction.com",
   "pre": [
    "Preheat the oven to 350°F (177°C). Grease two 9-inch cake pans, line with parchment paper rounds, then grease the parchment paper. Parchment paper helps the cakes seamlessly release from the pans. (If it's helpful, see this parchment paper rounds for cakes video & post.)"
@@ -189,11 +429,15 @@
      },
      {
       "t": "If cooled cakes are domed on top, use a large serrated knife to slice a thin layer off the tops to create a flat surface. This is called \"leveling\" the cakes. Discard or crumble over finished cake. Place 1 cake layer on your cake stand or serving plate. Evenly cover the top with frosting. Top with 2",
-      "in": []
+      "in": [
+       "s2"
+      ]
      },
      {
       "t": "Cover leftover cake tightly and store in the refrigerator for up to 5 days. I like using a cake carrier for storing and transporting.",
-      "in": []
+      "in": [
+       "s3"
+      ]
      }
     ]
    }
@@ -202,7 +446,9 @@
    "temp": 350,
    "unit": "F",
    "min": 23,
-   "max": 26
+   "max": 26,
+   "pan": "round-9",
+   "count": 2
   }
  },
  {
@@ -243,8 +489,7 @@
        "i2",
        "i3",
        "i4",
-       "i5",
-       "i9"
+       "i5"
       ]
      },
      {
@@ -254,6 +499,7 @@
        "i6",
        "i7",
        "i8",
+       "i9",
        "i10",
        "i11",
        "i12"
@@ -281,472 +527,188 @@
    }
   ],
   "bake": {
-   "temp": 425,
+   "temp": 350,
    "unit": "F",
-   "min": 16,
-   "max": 17,
+   "min": 21,
+   "max": 22,
    "pan": "muffin",
    "count": 12
   }
  },
-{
-    "id": "potato-casserole",
-    "title": "Potato Casserole",
-    "category": "Casseroles",
-    "from": "Lorene Mittman",
-    "pre": [
-      "Preheat oven to 350 F"
+ {
+  "id": "meat-marinade",
+  "title": "Meat Marinade",
+  "category": "Sauces & Marinades",
+  "parts": [
+   {
+    "ingredients": [
+     "1/2 cup olive oil",
+     "1/3 cup soy sauce",
+     "1 tablespoon brown sugar (packed)",
+     "1/3 cup fresh lemon juice",
+     "1/4 cup Worcestershire sauce",
+     "1 1/2 tablespoons garlic powder",
+     "2 tablespoons dried basil",
+     "2 tablespoons dried parsley flakes",
+     "1 teaspoon pepper, or to taste",
+     "1/4 teaspoon hot pepper sauce, or to taste (optional)",
+     "1 large clove garlic, minced"
     ],
-    "parts": [
-      {
-        "ingredients": [
-          "1 pkg (32 oz / 900 g) frozen hash brown potatoes",
-          "½ cup melted butter or margarine",
-          "¼ tsp. pepper",
-          "1 cup chopped onions (I fry them in a bit of the butter first)",
-          "1 can cream of chicken soup",
-          "2 cups sour cream",
-          "225g shredded cheddar cheese",
-          "Potato chips"
-        ],
-        "steps": [
-          {
-            "t": "Mix all ingredients except chips and place in a 9x13 baking pan.",
-            "in": [
-              "i0",
-              "i1",
-              "i2",
-              "i3",
-              "i4",
-              "i5",
-              "i6"
-            ]
-          },
-          {
-            "t": "Sprinkle with potato chip crumbs. Bake at 350 for at least an hour, until browned and bubbly.",
-            "in": [
-              "s0",
-              "i7"
-            ]
-          }
-        ]
-      }
-    ],
-    "bake": {
-      "temp": 350,
-      "unit": "F",
-      "min": 60,
-      "max": 60,
-      "pan": "rect-13x9",
-      "count": 1
-    }
-  },
-  {
-    "id": "chicken-broccoli-alfredo-stuffed-shells",
-    "title": "Chicken Broccoli Alfredo Stuffed Shells",
-    "category": "Casseroles",
-    "from": "Katelan Shartzer",
-    "pre": [
-      "Pre-heat oven to 350 degrees."
-    ],
-    "parts": [
-      {
-        "ingredients": [
-          "16 oz alfredo sauce",
-          "2 c cooked chicken, shredded",
-          "2 c cooked broccoli",
-          "1 c shredded cheddar cheese",
-          "1/4 c shredded parmesan",
-          "21 jumbo pasta shells",
-          "1 1/2 c spaghetti sauce (optional)"
-        ],
-        "steps": [
-          {
-            "t": "In a large bowl, mix alfredo, chicken, broccoli, and cheeses. Spoon mixture into pasta shells.",
-            "in": [
-              "i0",
-              "i1",
-              "i2",
-              "i3",
-              "i4",
-              "i5"
-            ]
-          },
-          {
-            "t": "Grease 13 x 9 baking dish with butter or cooking spray. Evenly spread spaghetti sauce on bottom of baking dish. Arrange shells in baking pan. Cover with foil and bake 35 minutes until heated thru.",
-            "in": [
-              "s0",
-              "i6"
-            ]
-          }
-        ]
-      }
-    ],
-    "bake": {
-      "temp": 350,
-      "unit": "F",
-      "min": 35,
-      "max": 35,
-      "pan": "rect-13x9",
-      "count": 1
-    }
-  },
-  {
-    "id": "meat-marinade",
-    "title": "Meat Marinade",
-    "category": "Sauces & Marinades",
-    "parts": [
-      {
-        "ingredients": [
-          "1/2 cup olive oil",
-          "1/3 cup soy sauce",
-          "1 tablespoon brown sugar (packed)",
-          "1/3 cup fresh lemon juice",
-          "1/4 cup Worcestershire sauce",
-          "1 1/2 tablespoons garlic powder",
-          "2 tablespoons dried basil",
-          "2 tablespoons dried parsley flakes",
-          "1 teaspoon pepper, or to taste",
-          "1/4 teaspoon hot pepper sauce, or to taste (optional)",
-          "1 large clove garlic, minced"
-        ],
-        "steps": [
-          {
-            "t": "Combine all the ingredients in a plastic zipper bag or bowl.",
-            "in": [
-              "i0",
-              "i1",
-              "i2",
-              "i3",
-              "i4",
-              "i5",
-              "i6",
-              "i7",
-              "i8",
-              "i9",
-              "i10"
-            ]
-          },
-          {
-            "t": "Add the steaks and allow to marinate in the refrigerator for at least 2 hours or overnight.",
-            "in": [
-              "s0"
-            ]
-          },
-          {
-            "t": "Remove from marinade and grill as desired.",
-            "in": [
-              "s1"
-            ]
-          }
-        ]
-      }
+    "steps": [
+     {
+      "t": "Combine all the ingredients in a plastic zipper bag or bowl.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3",
+       "i4",
+       "i5",
+       "i6",
+       "i7",
+       "i8",
+       "i9",
+       "i10"
+      ]
+     },
+     {
+      "t": "Add the steaks and allow to marinate in the refrigerator for at least 2 hours or overnight.",
+      "in": [
+       "s0"
+      ]
+     },
+     {
+      "t": "Remove from marinade and grill as desired.",
+      "in": [
+       "s1"
+      ]
+     }
     ]
-  },
-  {
-    "id": "mongolian-ground-beef-noodles",
-    "title": "Mongolian Ground Beef Noodles",
-    "category": "Casseroles",
-    "parts": [
-      {
-        "ingredients": [
-          "1 lb ground beef",
-          "8 oz rice noodles",
-          "1/4 cup soy sauce",
-          "2 tbsp hoisin sauce",
-          "2 cloves garlic, minced",
-          "1 tsp ginger, grated",
-          "1/4 cup brown sugar",
-          "1/2 cup beef broth",
-          "2 green onions, chopped",
-          "1 tbsp vegetable oil",
-          "Salt and pepper to taste"
-        ],
-        "steps": [
-          {
-            "t": "Cook rice noodles according to package instructions. Drain and set aside.",
-            "in": [
-              "i1"
-            ]
-          },
-          {
-            "t": "In a large skillet, heat vegetable oil over medium heat. Add ground beef and cook until browned.",
-            "in": [
-              "i0",
-              "i9"
-            ]
-          },
-          {
-            "t": "Add garlic and ginger to the skillet and cook for 1-2 minutes.",
-            "in": [
-              "s1",
-              "i4",
-              "i5"
-            ]
-          },
-          {
-            "t": "Stir in soy sauce, hoisin sauce, brown sugar, and beef broth. Simmer for 5 minutes.",
-            "in": [
-              "s2",
-              "i2",
-              "i3",
-              "i6",
-              "i7"
-            ]
-          },
-          {
-            "t": "Add cooked noodles to the skillet and toss to combine.",
-            "in": [
-              "s3",
-              "s0"
-            ]
-          },
-          {
-            "t": "Season with salt and pepper to taste.",
-            "in": [
-              "s4",
-              "i8",
-              "i10"
-            ]
-          }
-        ]
-      }
+   }
+  ]
+ },
+ {
+  "id": "mongolian-ground-beef-noodles",
+  "title": "Mongolian Ground Beef Noodles",
+  "category": "Casseroles",
+  "parts": [
+   {
+    "ingredients": [
+     "1 lb ground beef",
+     "8 oz rice noodles",
+     "1/4 cup soy sauce",
+     "2 tbsp hoisin sauce",
+     "2 cloves garlic, minced",
+     "1 tsp ginger, grated",
+     "1/4 cup brown sugar",
+     "1/2 cup beef broth",
+     "2 green onions, chopped",
+     "1 tbsp vegetable oil",
+     "Salt and pepper to taste"
+    ],
+    "steps": [
+     {
+      "t": "Cook rice noodles according to package instructions. Drain and set aside.",
+      "in": [
+       "i1"
+      ]
+     },
+     {
+      "t": "In a large skillet, heat vegetable oil over medium heat. Add ground beef and cook until browned.",
+      "in": [
+       "i0",
+       "i9"
+      ]
+     },
+     {
+      "t": "Add garlic and ginger to the skillet and cook for 1-2 minutes.",
+      "in": [
+       "s1",
+       "i4",
+       "i5"
+      ]
+     },
+     {
+      "t": "Stir in soy sauce, hoisin sauce, brown sugar, and beef broth. Simmer for 5 minutes.",
+      "in": [
+       "s2",
+       "i2",
+       "i3",
+       "i6",
+       "i7"
+      ]
+     },
+     {
+      "t": "Add cooked noodles to the skillet and toss to combine.",
+      "in": [
+       "s3",
+       "s0"
+      ]
+     },
+     {
+      "t": "Season with salt and pepper to taste.",
+      "in": [
+       "s4",
+       "i8",
+       "i10"
+      ]
+     }
     ]
-  },
-  {
-    "id": "challah-bread",
-    "title": "Challah Bread",
-    "category": "Breads & Muffins",
-    "serves": "1 (2-pound) loaf",
-    "from": "thekitchn.com",
-    "parts": [
-      {
-        "ingredients": [
-          "1 cup lukewarm water",
-          "2 teaspoons active dry or instant yeast",
-          "1/4 cup plus 1 pinch granulated sugar, divided",
-          "4 1/2 cups all-purpose flour, plus more as needed",
-          "1 tablespoon kosher salt",
-          "2 large eggs",
-          "1 large egg yolk (reserve the white for the egg wash)",
-          "1/4 cup neutral oil, such as vegetable or canola, plus more for the bowl",
-          "1 large egg white",
-          "1 tablespoon water"
-        ],
-        "steps": [
-          {
-            "t": "Place 1 cup lukewarm water in a small bowl. Sprinkle with 2 teaspoons active dry yeast and 1 pinch of the granulated sugar, and stir to combine. Let sit until you see a thin frothy layer across the top, 5 to 10 minutes. This means that the yeast is active and ready to use. (If you do not see this or if your yeast won't dissolve, it has likely expired and you'll need to purchase new yeast.)",
-            "in": [
-              "i0",
-              "i1",
-              "i2"
-            ]
-          },
-          {
-            "t": "Whisk 4 1/2 cups all-purpose flour, remaining 1/4 cup granulated sugar, and 1 tablespoon kosher salt together in a stand mixer. (Alternatively, use a large bowl and knead by hand.)",
-            "in": [
-              "s0",
-              "i3",
-              "i4"
-            ]
-          },
-          {
-            "t": "Make a well in the center of the flour mixture. Add 2 large eggs, 1 large egg yolk, and 1/4 cup neutral oil to the well. Whisk this mixture to form a slurry, pulling in a little flour from the sides of the bowl.",
-            "in": [
-              "s1",
-              "i5",
-              "i6",
-              "i7"
-            ]
-          },
-          {
-            "t": "Pour the yeast mixture over the egg slurry. Mix everything together with a wooden spoon or flexible spatula until a shaggy dough that is difficult to mix forms.",
-            "in": [
-              "s2"
-            ]
-          },
-          {
-            "t": "Mix with the hook attachment on low speed until a soft, smooth, and tacky dough forms, 6 to 8 minutes. (Alternatively, turn out the dough onto a floured work surface and knead by hand for about 10 minutes.) If the dough seems very sticky 5 minutes into the mixing time, mix in more flour a tablespoon at a time as needed.",
-            "in": [
-              "s3"
-            ]
-          },
-          {
-            "t": "Lightly coat a large bowl with oil. Transfer the dough ball into the bowl and turn to coat in the oil. Cover and let rise in a warm place until doubled in bulk, 1 1/2 to 2 hours.",
-            "in": [
-              "s4"
-            ]
-          },
-          {
-            "t": "Divide the dough into 3 or 6 equal pieces (about 3 or 6 ounces each), depending on the type of braid you'd like to do. Working on a lightly floured work surface, roll each piece of dough into a long rope about 16 inches long. If the ropes shrink as you try to roll them, let them rest for 5 minutes to relax the gluten and then try again.",
-            "in": [
-              "s5"
-            ]
-          },
-          {
-            "t": "Arrange the ropes vertically, then gather and squeeze them together at the very top. If making a 3-stranded challah, braid the ropes together like braiding hair or yarn and squeeze the other ends together when complete. If making a 6-stranded challah, the directions are below in the Recipe Notes.",
-            "in": [
-              "s6"
-            ]
-          },
-          {
-            "t": "Line a baking sheet with parchment paper. Place the braided loaf on top and sprinkle with a little flour. Cover with a kitchen towel and let rise in a warm place away from drafts until puffed and pillowy, about 1 hour. About 20 minutes before baking, heat the oven to 350°F.",
-            "in": [
-              "s7"
-            ]
-          },
-          {
-            "t": "Whisk 1 large egg white and 1 tablespoon water together in a small bowl with a fork. Brush it all over the challah, being sure to get in the cracks and down the sides of the loaf.",
-            "in": [
-              "s8",
-              "i8",
-              "i9"
-            ]
-          },
-          {
-            "t": "Bake, rotating the baking sheet halfway through, until the challah is deeply browned and the center registers at least 190°F, 30 to 35 minutes total. Transfer the challah onto a wire rack and let cool until just barely warm before serving, at least 45 minutes.",
-            "in": [
-              "s9"
-            ]
-          }
-        ]
-      }
+   }
+  ]
+ },
+ {
+  "id": "potato-casserole",
+  "title": "Potato Casserole",
+  "category": "Casseroles",
+  "from": "Lorene Mittman",
+  "pre": [
+   "Preheat oven to 350 F"
+  ],
+  "parts": [
+   {
+    "ingredients": [
+     "1 pkg (32 oz / 900 g) frozen hash brown potatoes",
+     "½ cup melted butter or margarine",
+     "¼ tsp. pepper",
+     "1 cup chopped onions (I fry them in a bit of the butter first)",
+     "1 can cream of chicken soup",
+     "2 cups sour cream",
+     "225g shredded cheddar cheese",
+     "Potato chips"
     ],
-    "notes": [
-      "Making a 6-Stranded Challah Braid: The name of the game here is \"over two, under one, over two.\" Carry the right-most rope over the two ropes beside it, slip it under the middle rope, and then carry it over the last two ropes. Lay the rope down parallel to the other ropes; it is now the furthest-left strand. Repeat this pattern until you reach the end of the loaf. Try to make your braid as tight as possible. Your braid will start listing to the left as you go; it's ok to lift it up and recenter the loaf if you need to. Once you reach the end, squeeze the ends of the ropes together and tuck them under the loaf.",
-      "At this point, your loaf is fairly long and skinny. If you'd like to make a celebration ring, stretch the loaf a little longer and pull the ends toward each other to create a circle. You can either squeeze the ends together, or if you're feeling adventurous, braid them into a continuous circle.",
-      "If you're making a regular loaf (as pictured), you need to \"plump\" it a little to tighten the ropes into more of a loaf shape. Place your left palm at the end of the braid and your right palm at the top, and gently push the two ends toward each other, just like plumping a pillow in slow motion. Then slip your fingers under the dough along either side and gently lift the dough while cupping it downwards. (This isn't a vital step, so don't worry if you're not sure you did it correctly.)",
-      "Substituting butter: If you don't need to keep a kosher table, you can substitute melted unsalted butter for the oil.",
-      "Storage: Wrap cooled challah tightly in plastic wrap and store at room temperature for up to 5 days, or freeze for up to 2 months.",
-      "Source: https://www.thekitchn.com/how-to-make-challah-bread-181004"
-    ],
-    "bake": {
-      "temp": 350,
-      "unit": "F",
-      "min": 30,
-      "max": 35,
-      "pan": "sheet",
-      "count": 1
-    }
-  },
-  {
-    "id": "cookies-cream-cake",
-    "title": "Cookies & Cream Cake",
-    "category": "Cakes",
-    "serves": "12",
-    "from": "sallysbakingaddiction.com",
-    "pre": [
-      "Preheat the oven to 350°F (177°C). Generously grease a 9×13-inch cake pan."
-    ],
-    "parts": [
-      {
-        "title": "Cake",
-        "ingredients": [
-          "2 and 1/2 cups (285g) cake flour (spooned & leveled)",
-          "2 teaspoons baking powder",
-          "1/2 teaspoon baking soda",
-          "1 teaspoon salt",
-          "3/4 cup (12 Tbsp; 170g) unsalted butter, softened to room temperature",
-          "1 and 1/2 cups (300g) granulated sugar",
-          "4 large egg whites, at room temperature",
-          "3/4 cup (180g) sour cream, at room temperature",
-          "1 Tablespoon pure vanilla extract",
-          "3/4 cup (180ml) whole milk, at room temperature*",
-          "1 and 1/4 cups chopped Oreos (110g, about 10 whole Oreos)*"
-        ],
-        "steps": [
-          {
-            "t": "Whisk the cake flour, baking powder, baking soda, and salt together. Set aside.",
-            "in": [
-              "i0",
-              "i1",
-              "i2",
-              "i3"
-            ]
-          },
-          {
-            "t": "Using a handheld or stand mixer fitted with a whisk attachment, beat the butter on high speed until smooth and creamy, about 1 minute. Add the sugar and beat on high speed for 2 minutes until creamed together. (Here's a helpful tutorial if you need guidance on how to cream butter and sugar.) Scrape down the sides and up the bottom of the bowl with a silicone spatula as needed. Add the egg whites. Beat on high speed until combined, about 2 minutes. Then beat in the sour cream and vanilla extract. Scrape down the sides and up the bottom of the bowl as needed. Mixture will appear curdled and that's ok. With the mixer on low speed, add the dry ingredients just until incorporated. With the mixer still running on low, slowly pour in the milk until combined. Do not overmix. Whisk it all by hand to make sure there are no lumps at the bottom of the bowl, then fold in the chopped Oreo pieces. Avoid over-mixing.",
-            "in": [
-              "s0",
-              "i4",
-              "i5",
-              "i6",
-              "i7",
-              "i8",
-              "i9",
-              "i10"
-            ]
-          },
-          {
-            "t": "Pour batter into prepared cake pan. Bake for 32–35 minutes or until the cake is baked through. To test for doneness, insert a toothpick into the center of the cake. If it comes out clean, it is done. Allow cake to cool completely in the pan set on a wire rack. The cake must be completely cool before frosting.",
-            "in": [
-              "s1"
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Frosting",
-        "ingredients": [
-          "6 ounces (170g) full-fat brick cream cheese, softened to room temperature",
-          "3/4 cup (90g) confectioners' sugar",
-          "1 teaspoon pure vanilla extract",
-          "1 and 1/2 cups (360ml) cold heavy cream or heavy whipping cream",
-          "1 cup chopped Oreos (90g, about 8 whole regular Oreos)*",
-          "optional: mini or regular Oreos for garnish"
-        ],
-        "steps": [
-          {
-            "t": "In a large bowl using a handheld or stand mixer fitted with a whisk attachment, beat the cream cheese on medium speed until creamy, about 1 minute. Scrape down the sides and bottom of the bowl and beat again as needed until completely smooth (no lumps). Add the confectioners' sugar and vanilla extract, and beat on medium speed until combined and completely smooth, at least 2 full minutes. Scrape down the sides and bottom of the bowl and beat again as needed.",
-            "in": [
-              "i0",
-              "i1",
-              "i2"
-            ]
-          },
-          {
-            "t": "Add a few Tablespoons of the cold heavy cream, and beat until the mixture smooths and thins out. Then, with the mixer running on low speed, pour in the remaining cream in a slow and steady stream. After all of the cream has been added, increase the speed to medium-high and whip until stiff peaks form, about 2–4 minutes.",
-            "in": [
-              "s0",
-              "i3"
-            ]
-          },
-          {
-            "t": "If you'd like to pipe any frosting on the cake like I did in the photo above, set aside about 1 cup of frosting. Fold chopped Oreos into remaining frosting (or all of the frosting if you are not piping any of it). Spread onto cooled cake—it will be a thick layer of frosting. I find a small offset spatula is best for frosting 9×13-inch sheet cakes. For the pictured piping, I used a Wilton 1M piping tip and piped a zigzag design around the border.",
-            "in": [
-              "s1",
-              "i4",
-              "i5",
-              "p0"
-            ]
-          },
-          {
-            "t": "Serve immediately or cover and set aside for a few hours before serving. Or cover and refrigerate for up to 1 day, then bring to room temperature before serving. You can definitely serve the cake cold, but many preferred it closer to room temperature. Frosting is sturdy enough at room temperature or in warmer weather for a few hours.",
-            "in": [
-              "s2"
-            ]
-          },
-          {
-            "t": "Cover leftover cake tightly and store in the refrigerator for up to 5 days.",
-            "in": [
-              "s3"
-            ]
-          }
-        ]
-      }
-    ],
-    "notes": [
-      "Source: https://sallysbakingaddiction.com/cookies-cream-sheet-cake/"
-    ],
-    "bake": {
-      "temp": 350,
-      "unit": "F",
-      "min": 32,
-      "max": 35,
-      "pan": "rect-13x9",
-      "count": 1
-    }
-  },
+    "steps": [
+     {
+      "t": "Mix all ingredients except chips and place in a 9x13 baking pan.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3",
+       "i4",
+       "i5",
+       "i6"
+      ]
+     },
+     {
+      "t": "Sprinkle with potato chip crumbs. Bake at 350 for at least an hour, until browned and bubbly.",
+      "in": [
+       "s0",
+       "i7"
+      ]
+     }
+    ]
+   }
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 60,
+   "max": 60,
+   "pan": "rect-13x9",
+   "count": 1
+  }
+ },
  {
   "title": "Swiss Meringue Buttercream",
   "id": "swiss-meringue-buttercream",
