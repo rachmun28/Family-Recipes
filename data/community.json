@@ -86,6 +86,50 @@
   }
  },
  {
+  "title": "Chicken Broccoli Alfredo Stuffed Shells added by Katelan Shartzer",
+  "id": "chicken-broccoli-alfredo-stuffed-shells-added-by-katelan-shartzer",
+  "category": "Casseroles",
+  "parts": [
+   {
+    "ingredients": [
+     "16 oz alfredo sauce",
+     "2 c cooked chicken, shredded",
+     "2 c cooked broccoli",
+     "1 c shredded cheddar cheese",
+     "1/4 c shredded parmesan",
+     "21 jumbo pasta shells",
+     "1 1/2 c spaghetti sauce (optional)"
+    ],
+    "steps": [
+     {
+      "t": "Pre-heat oven to 350 degrees.",
+      "in": [
+       "i3",
+       "i4"
+      ]
+     },
+     {
+      "t": "In a large bowl, mix alfredo, chicken, broccoli, and cheeses. Spoon mixture into pasta shells.",
+      "in": [
+       "s0",
+       "i0",
+       "i1",
+       "i2",
+       "i5"
+      ]
+     },
+     {
+      "t": "Grease 13 x 9 baking dish with butter or cooking spray. Evenly spread spaghetti sauce on bottom of baking dish. Arrange shells in baking pan. Cover with foil and bake 35 minutes until heated thru.",
+      "in": [
+       "s1",
+       "i6"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "title": "Deliciously Moist Chocolate Layer Cake",
   "id": "deliciously-moist-chocolate-layer-cake",
   "category": "Cakes",
