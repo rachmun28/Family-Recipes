@@ -2,10 +2,11 @@
 """Read a recipe submitted through a GitHub issue and add it to data/community.json.
 
 Used by .github/workflows/accept-recipe.yml. Reads the issue body from the
-ISSUE_BODY environment variable, finds the ```json block, validates it and
+ISSUE_BODY environment variable, finds the ```json block (or, for long recipes,
+the compressed ```cookbook block that share links also use), validates it and
 writes the merged list back. Prints the recipe title on success.
 """
-import json, os, re, sys, pathlib, unicodedata
+import base64, json, os, re, sys, pathlib, unicodedata, zlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "community.json"
@@ -63,7 +64,7 @@ def validate(r):
             if not isinstance(s, dict):
                 fail("bad step")
             refs = [x for x in (s.get("in") or []) if isinstance(x, str) and re.fullmatch(r"[isp]\d{1,3}", x)]
-            steps.append({"t": text(s.get("t", ""), 300), "in": refs})
+            steps.append({"t": text(s.get("t", ""), 2000), "in": refs})
         q = {"ingredients": ings, "steps": steps}
         if p.get("title"):
             q["title"] = text(p["title"], 120)
@@ -81,15 +82,27 @@ def validate(r):
     return out
 
 
+def unpack(code):
+    """Decode a share-link code: 'z' + base64url(deflate-raw(JSON)) or 'j' + base64url(JSON)."""
+    kind, b64 = code[0], code[1:]
+    raw = base64.urlsafe_b64decode(b64 + "=" * (-len(b64) % 4))
+    return (zlib.decompress(raw, -15) if kind == "z" else raw).decode("utf-8")
+
+
 def main():
     body = os.environ.get("ISSUE_BODY", "")
     m = re.search(r"```json\s*(\{.*?\})\s*```", body, re.S)
-    if not m:
-        fail("no ```json block found in the issue")
     try:
-        recipe = validate(json.loads(m.group(1)))
-    except json.JSONDecodeError as e:
-        fail(f"the recipe block isn't valid JSON: {e}")
+        if m:
+            text_ = m.group(1)
+        else:
+            c = re.search(r"```cookbook\s*([zj][A-Za-z0-9_-]+)\s*```", body) or re.search(r"#/shared/([zj][A-Za-z0-9_-]+)", body)
+            if not c:
+                fail("no recipe block found in the issue")
+            text_ = unpack(c.group(1))
+        recipe = validate(json.loads(text_))
+    except (json.JSONDecodeError, zlib.error, ValueError, UnicodeDecodeError) as e:
+        fail(f"the recipe block couldn't be read: {e}")
     data = json.loads(OUT.read_text()) if OUT.exists() else []
     data = [x for x in data if x.get("id") != recipe["id"]] + [recipe]
     data.sort(key=lambda x: x["title"].lower())
