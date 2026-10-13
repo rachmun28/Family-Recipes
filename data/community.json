@@ -246,6 +246,76 @@
   }
  },
  {
+  "title": "Mongolian Ground Beef Noodles",
+  "id": "mongolian-ground-beef-noodles",
+  "category": "Casseroles",
+  "parts": [
+   {
+    "ingredients": [
+     "1 lb ground beef",
+     "8 oz rice noodles",
+     "1/4 cup soy sauce",
+     "2 tbsp hoisin sauce",
+     "2 cloves garlic, minced",
+     "1 tsp ginger, grated",
+     "1/4 cup brown sugar",
+     "1/2 cup beef broth",
+     "2 green onions, chopped",
+     "1 tbsp vegetable oil",
+     "Salt and pepper to taste"
+    ],
+    "steps": [
+     {
+      "t": "Cook rice noodles according to package instructions. Drain and set aside.",
+      "in": [
+       "i1",
+       "i8"
+      ]
+     },
+     {
+      "t": "In a large skillet, heat vegetable oil over medium heat. Add ground beef and cook until browned.",
+      "in": [
+       "s0",
+       "i0",
+       "i7",
+       "i9"
+      ]
+     },
+     {
+      "t": "Add garlic and ginger to the skillet and cook for 1-2 minutes.",
+      "in": [
+       "s1",
+       "i4",
+       "i5"
+      ]
+     },
+     {
+      "t": "Stir in soy sauce, hoisin sauce, brown sugar, and beef broth. Simmer for 5 minutes.",
+      "in": [
+       "s2",
+       "i2",
+       "i3",
+       "i6"
+      ]
+     },
+     {
+      "t": "Add cooked noodles to the skillet and toss to combine.",
+      "in": [
+       "s3"
+      ]
+     },
+     {
+      "t": "Season with salt and pepper to taste.",
+      "in": [
+       "s4",
+       "i10"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "title": "Swiss Meringue Buttercream",
   "id": "swiss-meringue-buttercream",
   "category": "Icings & Sauces",
