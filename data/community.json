@@ -1423,6 +1423,74 @@
   ]
  },
  {
+  "id": "one-pot-chicken-and-rice",
+  "title": "One-Pot Chicken and Rice",
+  "category": "Chicken & Poultry",
+  "serves": "4",
+  "parts": [
+   {
+    "ingredients": [
+     "4 chicken thighs, bone-in and skin-on",
+     "1 cup long-grain rice",
+     "2 cups chicken broth",
+     "1 onion, chopped",
+     "3 cloves garlic, minced",
+     "1 cup frozen peas",
+     "1 teaspoon paprika",
+     "1 teaspoon dried thyme",
+     "Salt and pepper to taste",
+     "2 tablespoons olive oil",
+     "Fresh parsley, chopped (for garnish)"
+    ],
+    "steps": [
+     {
+      "t": "In a large pot or Dutch oven, heat the oil over medium-high heat. Season the chicken with salt, pepper and paprika. Sear skin-side down 5–7 minutes until golden brown, flip and cook 5 minutes more. Remove and set aside.",
+      "in": [
+       "i0",
+       "i6",
+       "i8",
+       "i9"
+      ]
+     },
+     {
+      "t": "In the same pot, sauté the onion and garlic 2–3 minutes until the onion is translucent. Stir in the rice and let it toast about 1 minute.",
+      "in": [
+       "i3",
+       "i4",
+       "i1"
+      ]
+     },
+     {
+      "t": "Pour in the broth, add the thyme and stir. Return the chicken, placing it on top of the rice. Bring to a boil, then cover and simmer on low 25–30 minutes, until the rice is tender and the chicken is cooked through.",
+      "in": [
+       "s0",
+       "s1",
+       "i2",
+       "i7"
+      ]
+     },
+     {
+      "t": "For the last 5 minutes, stir in the frozen peas gently. Take off the heat and let it sit, covered, 5 minutes more.",
+      "in": [
+       "s2",
+       "i5"
+      ]
+     },
+     {
+      "t": "Garnish with fresh parsley before serving.",
+      "in": [
+       "s3",
+       "i10"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Prep 10 minutes, cooking 40 minutes, total 50 minutes."
+  ]
+ },
+ {
   "id": "peanut-butter-marshmallow-squares",
   "title": "Peanut Butter Marshmallow Squares",
   "category": "Bars & Squares",
