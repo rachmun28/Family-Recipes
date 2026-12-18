@@ -1,5 +1,155 @@
 [
  {
+  "id": "best-classic-shepherds-pie",
+  "title": "Best Classic Shepherd's Pie",
+  "category": "Casseroles",
+  "serves": "6",
+  "from": "thewholesomedish.com (Amanda Finks)",
+  "parts": [
+   {
+    "title": "Meat filling",
+    "ingredients": [
+     "2 tablespoons olive oil",
+     "1 cup chopped yellow onion",
+     "1 lb. 90% lean ground beef (or ground lamb)",
+     "2 teaspoons dried parsley leaves",
+     "1 teaspoon dried rosemary leaves",
+     "1 teaspoon dried thyme leaves",
+     "1/2 teaspoon salt",
+     "1/2 teaspoon ground black pepper",
+     "1 tablespoon Worcestershire sauce",
+     "2 garlic cloves, minced",
+     "2 tablespoons all purpose flour",
+     "2 tablespoons tomato paste",
+     "1 cup beef broth",
+     "1 cup frozen mixed peas & carrots*",
+     "1/2 cup frozen corn kernels"
+    ],
+    "steps": [
+     {
+      "t": "Heat the oil in a large skillet over medium-high heat for 2 minutes. Add the onions and cook 5 minutes, stirring occasionally.",
+      "in": [
+       "i0",
+       "i1"
+      ]
+     },
+     {
+      "t": "Add the ground beef (or lamb) and break it apart with a wooden spoon. Add the parsley, rosemary, thyme, salt and pepper. Stir well and cook 6–8 minutes, until the meat is browned, stirring occasionally.",
+      "in": [
+       "s0",
+       "i2",
+       "i3",
+       "i4",
+       "i5",
+       "i6",
+       "i7"
+      ]
+     },
+     {
+      "t": "Add the Worcestershire sauce and garlic. Stir and cook for 1 minute.",
+      "in": [
+       "s1",
+       "i8",
+       "i9"
+      ]
+     },
+     {
+      "t": "Add the flour and tomato paste. Stir until well incorporated and no clumps of tomato paste remain.",
+      "in": [
+       "s2",
+       "i10",
+       "i11"
+      ]
+     },
+     {
+      "t": "Add the broth, peas and carrots, and corn. Bring to a boil, then reduce to a simmer for 5 minutes, stirring occasionally.",
+      "in": [
+       "s3",
+       "i12",
+       "i13",
+       "i14"
+      ]
+     },
+     {
+      "t": "Set the meat mixture aside. Preheat the oven to 400°F.",
+      "in": [
+       "s4"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Potato topping",
+    "ingredients": [
+     "1 1/2 - 2 lb. russet potatoes (about 2 large), peeled and cut into 1-inch cubes",
+     "8 tablespoons unsalted butter (1 stick)",
+     "1/3 cup half & half",
+     "1/2 teaspoon garlic powder",
+     "1/2 teaspoon salt",
+     "1/4 teaspoon ground black pepper",
+     "1/4 cup parmesan cheese"
+    ],
+    "steps": [
+     {
+      "t": "Cover the potatoes with water in a large pot. Bring to a boil, then reduce to a simmer and cook until fork tender, 10–15 minutes.",
+      "in": [
+       "i0"
+      ]
+     },
+     {
+      "t": "Drain in a colander, return the potatoes to the hot pot and let them sit 1 minute to evaporate any remaining liquid.",
+      "in": [
+       "s0"
+      ]
+     },
+     {
+      "t": "Add the butter, half & half, garlic powder, salt and pepper. Mash until everything is mixed together.",
+      "in": [
+       "s1",
+       "i1",
+       "i2",
+       "i3",
+       "i4",
+       "i5"
+      ]
+     },
+     {
+      "t": "Stir in the parmesan until well combined.",
+      "in": [
+       "s2",
+       "i6"
+      ]
+     },
+     {
+      "t": "Spread the meat mixture in a 9x9 (or 7x11) inch baking dish. Spoon the mashed potatoes on top and carefully spread into an even layer.",
+      "in": [
+       "s3",
+       "p0"
+      ]
+     },
+     {
+      "t": "If the dish looks very full, set it on a rimmed baking sheet to catch drips, then {bake}, uncovered. Cool 15 minutes before serving.",
+      "in": [
+       "s4"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "*No frozen mixed peas and carrots? Use 1/2 cup frozen peas and 1/2 cup frozen sliced carrots.",
+   "Start preheating the oven once the meat filling is made, so it's ready when the potatoes are."
+  ],
+  "bake": {
+   "temp": 400,
+   "unit": "F",
+   "min": 25,
+   "max": 30,
+   "pan": "square-9",
+   "count": 1
+  }
+ },
+ {
   "title": "Best Ever Banana Muffins",
   "id": "best-ever-banana-muffins",
   "category": "Breads & Muffins",
@@ -534,6 +684,105 @@
    "pan": "muffin",
    "count": 12
   }
+ },
+ {
+  "id": "instant-pot-beef-stew",
+  "title": "Instant Pot Beef Stew",
+  "category": "Soups & Stews",
+  "serves": "6",
+  "from": "kristineskitchenblog.com (Kristine Rosenblatt)",
+  "parts": [
+   {
+    "ingredients": [
+     "2 pounds boneless beef chuck roast (or beef stew meat)",
+     "2 tablespoons olive oil, divided",
+     "1 teaspoon salt",
+     "1/2 teaspoon black pepper",
+     "1 yellow onion, chopped",
+     "3 cloves garlic, minced",
+     "3 cups unsalted beef stock (or low sodium beef broth)",
+     "2 tablespoons tomato paste",
+     "1 tablespoon Worcestershire sauce",
+     "1 teaspoon dried Italian seasoning",
+     "1 teaspoon dried thyme",
+     "1 bay leaf",
+     "4 carrots, cut into 1-inch pieces on the diagonal",
+     "1 1/2 pounds Yukon gold potatoes* (about 4 medium), cut into 1 1/2-inch pieces",
+     "2 tablespoons cornstarch",
+     "2 tablespoons water"
+    ],
+    "steps": [
+     {
+      "t": "If using chuck roast, cut the beef into 1 1/2 to 2 inch cubes.",
+      "in": [
+       "i0"
+      ]
+     },
+     {
+      "t": "On sauté, heat 1 tbsp of the oil. Brown half the beef in a single layer, sprinkled with half the salt and pepper, about 4 minutes per side without moving it. Remove to a bowl. Repeat with the remaining oil, beef, salt and pepper.",
+      "in": [
+       "s0",
+       "i1",
+       "i2",
+       "i3"
+      ]
+     },
+     {
+      "t": "Sauté the onion 2–3 minutes until it begins to soften. Add the garlic, press cancel, and cook, stirring, for 30 seconds.",
+      "in": [
+       "i4",
+       "i5"
+      ]
+     },
+     {
+      "t": "While the pot is hot, pour in 1 cup of the broth and scrape up the browned bits. Pour in the remaining 2 cups.",
+      "in": [
+       "s2",
+       "i6"
+      ]
+     },
+     {
+      "t": "Stir in the tomato paste, Worcestershire, Italian seasoning, thyme and bay leaf. Add the beef back with its juices, then place the carrots and potatoes on top. Do not stir.",
+      "in": [
+       "s1",
+       "s3",
+       "i7",
+       "i8",
+       "i9",
+       "i10",
+       "i11",
+       "i12",
+       "i13"
+      ]
+     },
+     {
+      "t": "Seal the lid, valve to sealing. Pressure cook on high for 35 minutes (it takes 10–15 minutes to come to pressure). Let it release naturally for 10 minutes, then quick release the rest.",
+      "in": [
+       "s4"
+      ]
+     },
+     {
+      "t": "Open the lid and remove the bay leaf.",
+      "in": [
+       "s5"
+      ]
+     },
+     {
+      "t": "Stir the cornstarch and water together, pour into the pot and simmer on sauté, stirring gently, until slightly thickened. Try not to break up the vegetables.",
+      "in": [
+       "s6",
+       "i14",
+       "i15"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "*Use waxy potatoes such as yellow or Yukon gold; they hold up under pressure. Baby potatoes can go too soft, and russets fall apart.",
+   "Keeps in an airtight container in the fridge up to 3 days, or frozen up to 3 months (thaw overnight in the fridge before reheating).",
+   "Serve with crusty bread and a green salad."
+  ]
  },
  {
   "id": "meat-marinade",

@@ -66,6 +66,15 @@ h3 { font-size: 1.1rem; }
 .topnav a { text-decoration: none; color: var(--ink); padding: 6px 12px; border-radius: 999px; font-size: .95rem; }
 .topnav a.active { background: var(--surface-2); }
 .topnav .btn-add, .topnav .btn-add.active { background: var(--red); color: var(--on-red); }
+.topnav { align-items: center; }
+.refresh { display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: transparent; color: var(--navy); }
+.refresh:hover { background: var(--surface-2); }
+.refresh:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.refresh:disabled { cursor: progress; }
+.refresh.spin svg { animation: refresh-spin .8s linear infinite; }
+@keyframes refresh-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .refresh.spin svg { animation: none; } .refresh.spin { opacity: .5; } }
 
 main { max-width: 1160px; margin: 0 auto; padding: 20px 16px 60px; outline: none; }
 .foot { max-width: 1160px; margin: 0 auto; padding: 18px 16px 40px; color: var(--muted); font-size: .9rem; display: flex; gap: 8px; flex-wrap: wrap; border-top: 1px solid var(--line); }
@@ -205,6 +214,7 @@ table.simple th { color: var(--muted); font-weight: 700; font-size: .82rem; text
   body { font-size: 16px; }
   .topbar { padding: 8px 12px; }
   .topnav a { padding: 5px 9px; font-size: .88rem; }
+  .refresh { width: 32px; height: 32px; }
   table.rgrid { font-size: .88rem; }
   table.rgrid td { padding: 4px 6px; }
   table.rgrid td.ing { min-width: 120px; }

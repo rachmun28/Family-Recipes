@@ -8,11 +8,12 @@ The family's recipe cards as a website. Each recipe is drawn as a left-to-right 
 - **Units**: "As written + metric", "Cups & spoons", or "Grams & mL". Cups ↔ grams uses an ingredient density table, so flour, sugar, butter and so on convert correctly.
 - **Changing the pan?** box on baked recipes: pick a different pan size, shape or material. It works out how many pans or muffin cups you need, how deep the batter will be, and the adjusted time and temperature.
 - **Kitchen tools** page: a measure converter, an oven-temperature table, a stand-alone bake-time estimator and a pan-size chart.
+- **↻ button** (top bar): checks for new and updated recipes, and reloads the site if its code has changed. Handy when the site is saved to a phone's home screen, where there's no pull-to-refresh. It also checks by itself when you come back to the app after half an hour or more.
 - **Add recipe**: a form with a live table preview. Recipes can be saved on the device, shared as a link, or submitted to the shared cookbook.
 
 ## Adding recipes from websites
 
-- **On a computer:** open *Settings & sharing* on your site and drag the **+ Add to Recipe Box** button to your browser's bookmarks bar. On any recipe page, click that bookmark: the recipe opens in your Recipe Box with everything filled in (name, servings, ingredients, steps, oven temperature, time and pan size), ready to check and save. It reads the recipe data that most recipe sites include (Allrecipes, Food Network, Canadian Living, NYT Cooking, most blogs). If a site has none, select the recipe text first and click the bookmark again.
+- **On a computer:** open *Settings & sharing* on your site and drag the **+ Add to Munro Recipes** button to your browser's bookmarks bar. On any recipe page, click that bookmark: the recipe opens in your Recipe Box with everything filled in (name, servings, ingredients, steps, oven temperature, time and pan size), ready to check and save. It reads the recipe data that most recipe sites include (Allrecipes, Food Network, Canadian Living, NYT Cooking, most blogs). If a site has none, select the recipe text first and click the bookmark again.
 - **On a phone:** open *+ Add recipe*, tap **Copying a recipe from a website?**, paste the copied recipe and press **Fill in the form**.
 
 In both cases each step is linked to the ingredients it mentions, so the table builds itself. Tap the chips to move anything that landed in the wrong step. "Preheat" and "grease the pan" steps go to *Before you start*.

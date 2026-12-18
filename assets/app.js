@@ -39,6 +39,7 @@ const S = {
   view: store.get('view', 'table'),
   favs: new Set(store.get('favs', [])),
   home: { q: '', cat: '', scroll: 0 },
+  codeStamp: null,
 };
 function rebuildIndex() {
   const map = new Map();
@@ -1537,27 +1538,74 @@ function applyTheme() {
   else document.documentElement.setAttribute('data-theme', t);
 }
 
+/* ------------------------------------------------------------- refresh */
+/* A home-screen web app can stay open in the background for days, so it never reloads by itself and
+   there is no pull-to-refresh. The ↻ button (and returning to the app after a while) fetches the
+   recipe lists again past every cache, and reloads the page if the site's own code has changed. */
+const CODE_FILES = ['assets/app.js', 'assets/app.css', 'config.js'];
+const hashText = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0; return h.toString(36) + ':' + t.length; };
+async function codeStamp(mode) {
+  const parts = await Promise.all(CODE_FILES.map(u => fetch(u, { cache: mode }).then(r => r.ok ? r.text() : '').then(hashText).catch(() => '')));
+  return parts.includes('') ? null : parts.join('|');
+}
+async function loadData(mode) {
+  const get = async (url, fallback) => {
+    try { const r = await fetch(url, { cache: mode }); if (!r.ok) throw new Error(r.status); return await r.json(); }
+    catch { return fallback; }
+  };
+  const [base, community, pans] = await Promise.all([get('data/recipes.json', null), get('data/community.json', null), get('assets/pans.json', null)]);
+  if (base) S.base = base;
+  if (Array.isArray(community)) S.community = community.filter(r => { try { validateRecipe(r); return true; } catch { return false; } });
+  if (Array.isArray(pans) && pans.length) { S.pans = pans; S.panById = new Map(pans.map(p => [p.id, p])); }
+  return !!base;
+}
+let refreshing = false, lastRefresh = Date.now();
+async function refreshAll(quiet = false) {
+  if (refreshing) return;
+  refreshing = true; lastRefresh = Date.now();
+  const btn = $('#refresh'); if (btn) { btn.classList.add('spin'); btn.disabled = true; }
+  const view = document.body.dataset.view;
+  const editing = view === 'add' || view === 'edit';
+  try {
+    const before = new Set(S.recipes.map(r => r.id + '|' + JSON.stringify(r).length));
+    const beforeIds = new Set(S.recipes.map(r => r.id));
+    const ok = await loadData('reload');
+    if (!ok) { if (!quiet) toast('Couldn’t reach the site — check your connection and try again.'); return; }
+    const stamp = await codeStamp('reload');
+    if (stamp && S.codeStamp && stamp !== S.codeStamp && !editing) {
+      store.set('justUpdated', 1); location.reload(); return;
+    }
+    rebuildIndex();
+    const added = S.recipes.filter(r => !beforeIds.has(r.id)).length;
+    const changed = S.recipes.filter(r => beforeIds.has(r.id) && !before.has(r.id + '|' + JSON.stringify(r).length)).length;
+    if (!editing && (added || changed || !quiet)) route();
+    const bits = [added && `${added} new recipe${added > 1 ? 's' : ''}`, changed && `${changed} updated`].filter(Boolean);
+    if (bits.length) toast(bits.join(', ') + '.');
+    else if (!quiet) toast(stamp && S.codeStamp && stamp !== S.codeStamp ? 'The site was updated. Press ↻ again after saving your recipe.' : 'You’re up to date.');
+  } finally {
+    refreshing = false;
+    if (btn) { btn.classList.remove('spin'); btn.disabled = false; }
+  }
+}
+
 async function boot() {
   applyTheme();
   $('#brand-title').textContent = CFG.title;
-  const get = async (url, fallback) => {
-    try { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status); return await r.json(); }
-    catch { return fallback; }
-  };
-  const [base, community, pans] = await Promise.all([get('data/recipes.json', null), get('data/community.json', []), get('assets/pans.json', [])]);
-  if (!base) { app().innerHTML = '<p class="empty">Couldn’t load the recipes. If you opened index.html straight from your computer, use the GitHub Pages address instead (browsers block loading data from local files).</p>'; return; }
-  S.base = base;
-  S.community = Array.isArray(community) ? community.filter(r => { try { validateRecipe(r); return true; } catch { return false; } }) : [];
-  S.pans = pans; S.panById = new Map(pans.map(p => [p.id, p]));
+  if (!(await loadData('no-cache'))) { app().innerHTML = '<p class="empty">Couldn’t load the recipes. If you opened index.html straight from your computer, use the GitHub Pages address instead (browsers block loading data from local files).</p>'; return; }
   rebuildIndex();
   window.addEventListener('hashchange', route);
   document.addEventListener('keydown', e => {
     if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { const q = $('#q'); if (q) { e.preventDefault(); q.focus(); } }
   });
   route();
+  const rb = $('#refresh'); if (rb) rb.addEventListener('click', () => refreshAll(false));
+  // back in the app after half an hour or more: check quietly
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - lastRefresh > 30 * 60e3) refreshAll(true); });
+  if (store.get('justUpdated', 0)) { store.set('justUpdated', 0); toast('Updated to the latest version of the site.'); }
+  codeStamp('no-cache').then(st => { S.codeStamp = st; });
 }
 
 // exposed for tests
-window.__cookbook = { draftFrom, draftFromText, draftFromLd, bookmarkletSource, parseIng, fmtIng, density, usVol, estimate, tempify, recipeBodyHtml, S, panArea, guessCategory, openIssue };
+window.__cookbook = { draftFrom, draftFromText, draftFromLd, bookmarkletSource, parseIng, fmtIng, density, usVol, estimate, tempify, recipeBodyHtml, S, panArea, guessCategory, openIssue, refreshAll };
 boot();
 })();
