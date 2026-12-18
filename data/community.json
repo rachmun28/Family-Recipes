@@ -1141,6 +1141,46 @@
   ]
  },
  {
+  "id": "maple-balsamic-dressing",
+  "title": "Maple Balsamic Dressing",
+  "category": "Salads & Dressings",
+  "serves": "About 1 cup",
+  "from": "Janet and Greta Podleski, Every Salad Ever",
+  "parts": [
+   {
+    "ingredients": [
+     "1/2 cup olive oil",
+     "1/4 cup balsamic vinegar",
+     "2 tbsp pure maple syrup",
+     "1 tbsp freshly squeezed lemon juice",
+     "1 tbsp Dijon mustard",
+     "1 tbsp minced shallots (or 1 tsp minced garlic)",
+     "1/4 tsp salt",
+     "1/4 tsp pepper"
+    ],
+    "steps": [
+     {
+      "t": "Whisk everything together in a bowl, or shake it in a jar with a tight lid, until well blended.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3",
+       "i4",
+       "i5",
+       "i6",
+       "i7"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Their most requested dressing. Use it on any leafy green salad.",
+   "The post gave only the ingredients; whisking or shaking them together is the usual way to make it."
+  ]
+ },
+ {
   "id": "marshmallow-surprise-hot-cocoa-cookies",
   "title": "Marshmallow Surprise Hot Cocoa Cookies",
   "category": "Cookies",
