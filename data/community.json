@@ -402,6 +402,272 @@
   }
  },
  {
+  "id": "christmas-cookie-sparkles",
+  "title": "Christmas Cookie Sparkles",
+  "category": "Cookies",
+  "serves": "32 cookies",
+  "from": "Sally's Baking Addiction",
+  "parts": [
+   {
+    "ingredients": [
+     "3 cups (375 g) all-purpose flour, spooned and levelled",
+     "1½ tsp baking powder",
+     "½ tsp salt",
+     "1 cup (226 g) unsalted butter, softened",
+     "2 oz (57 g) full-fat brick cream cheese, softened",
+     "1 cup (200 g) granulated sugar",
+     "1 large egg, room temperature",
+     "2 tsp vanilla extract",
+     "½ tsp almond extract (optional)",
+     "¾ cup (150 g) sprinkles: sanding sugar, nonpareils and/or jimmies"
+    ],
+    "steps": [
+     {
+      "t": "Whisk the flour, baking powder and salt.",
+      "in": [
+       "i0",
+       "i1",
+       "i2"
+      ]
+     },
+     {
+      "t": "Beat the butter and cream cheese until smooth. Add the sugar, egg and both extracts and beat again.",
+      "in": [
+       "i3",
+       "i4",
+       "i5",
+       "i6",
+       "i7",
+       "i8"
+      ]
+     },
+     {
+      "t": "On low, add the dry ingredients. The dough will be thick.",
+      "in": [
+       "s1",
+       "s0"
+      ]
+     },
+     {
+      "t": "Cover and chill at least 1 hour (up to 3–4 days; if chilled more than 2–3 hours, let it sit 30 minutes before rolling).",
+      "in": [
+       "s2"
+      ]
+     },
+     {
+      "t": "Heat the oven to 350°F and line two sheets. Roll 1 Tbsp portions into balls, coat in sprinkles and space 2 inches apart. Press each down a little with the bottom of a measuring cup.",
+      "in": [
+       "s3",
+       "i9"
+      ]
+     },
+     {
+      "t": "{bake}, until the edges are lightly browned. Cool 5 minutes on the sheet, then move to a rack.",
+      "in": [
+       "s4"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Keeps 1 week covered. Baked cookies or unrolled dough balls freeze up to 3 months.",
+   "Source: https://sallysbakingaddiction.com/christmas-cookie-sparkles/"
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 12,
+   "max": 13,
+   "pan": "sheet",
+   "count": 1
+  }
+ },
+ {
+  "id": "christmas-cornflake-crack",
+  "title": "Christmas Cornflake Crack",
+  "category": "Candy & Fudge",
+  "serves": "1 tray",
+  "from": "Anna Marie Eats",
+  "pre": [
+   "Heat the oven to 180°C (160°C fan). Line a 38 × 25 cm (15 × 10 in) tray with baking paper."
+  ],
+  "parts": [
+   {
+    "ingredients": [
+     "240 g brown sugar",
+     "160 g butter",
+     "150 g cornflakes",
+     "250 g good-quality milk chocolate",
+     "Flaky sea salt"
+    ],
+    "steps": [
+     {
+      "t": "Melt the butter and brown sugar in a small pot over medium heat. Once it boils, keep stirring for about 1 minute, then take it off the heat.",
+      "in": [
+       "i0",
+       "i1"
+      ]
+     },
+     {
+      "t": "Pour the caramel over the cornflakes, toss to coat and spread evenly in the tray.",
+      "in": [
+       "s0",
+       "i2"
+      ]
+     },
+     {
+      "t": "Bake 8–10 minutes, until bubbling and golden. Let it cool in the tray.",
+      "in": [
+       "s1"
+      ]
+     },
+     {
+      "t": "Melt about two-thirds of the chocolate over a pot of simmering water. Off the heat, stir in the rest until smooth, then let it cool to about room temperature.",
+      "in": [
+       "i3"
+      ]
+     },
+     {
+      "t": "Flip the cooled slab over and spread the chocolate on the underside. Sprinkle with sea salt.",
+      "in": [
+       "s2",
+       "s3",
+       "i4"
+      ]
+     },
+     {
+      "t": "Let it set at room temperature (or in the fridge to speed it up), then snap into pieces.",
+      "in": [
+       "s4"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Store airtight in the fridge or somewhere cool.",
+   "Source: https://annamarieeats.com/2026/08/20/christmas-cornflake-crack/"
+  ],
+  "bake": {
+   "temp": 180,
+   "unit": "C",
+   "min": 8,
+   "max": 10,
+   "pan": "jelly-15x10",
+   "count": 1
+  }
+ },
+ {
+  "id": "classic-pavlova",
+  "title": "Classic Pavlova",
+  "category": "Desserts",
+  "serves": "10–12",
+  "from": "RecipeTin Eats",
+  "pre": [
+   "Separate the eggs while cold, measure 160 ml of whites, and let them come to room temperature.",
+   "Draw a 20 cm (8 in) circle on parchment, turn it over and lay it on a tray. Heat the oven to 180°C/350°F (160°C fan) with a shelf in the lowest third."
+  ],
+  "parts": [
+   {
+    "title": "Meringue",
+    "ingredients": [
+     "160 ml egg whites (about 5–6 eggs), at room temperature",
+     "270 g (1¼ cups) caster (superfine) sugar",
+     "1 Tbsp cornstarch",
+     "1 tsp white vinegar or lemon juice"
+    ],
+    "steps": [
+     {
+      "t": "Beat the whites on high about 1½ minutes, to soft peaks.",
+      "in": [
+       "i0"
+      ]
+     },
+     {
+      "t": "With the mixer running, add the sugar gradually over about 2 minutes.",
+      "in": [
+       "s0",
+       "i1"
+      ]
+     },
+     {
+      "t": "Keep beating 10 more minutes. Rub a little between your fingers; it should feel smooth, not gritty.",
+      "in": [
+       "s1"
+      ]
+     },
+     {
+      "t": "Sift in the cornstarch, add the vinegar and beat 2 minutes more.",
+      "in": [
+       "s2",
+       "i2",
+       "i3"
+      ]
+     },
+     {
+      "t": "Spread the meringue inside the circle with sloping sides: low and wide (no taller than 5 cm) with big swirls, or taller (about 6 cm) with ridged sides.",
+      "in": [
+       "s3"
+      ]
+     },
+     {
+      "t": "Put it on the low shelf and turn the oven straight down to 110°C/225°F (100°C fan). Bake 1½ hours without opening the door.",
+      "in": [
+       "s4"
+      ]
+     },
+     {
+      "t": "Check the shell is crisp, then switch the oven off and leave the pavlova inside to cool for at least 3 hours, or overnight.",
+      "in": [
+       "s5"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cream and topping",
+    "ingredients": [
+     "2 cups (470 g) cold whipping (heavy) cream",
+     "2 Tbsp caster sugar",
+     "1 tsp vanilla extract",
+     "About 400–500 g fruit: strawberries, raspberries, blueberries, kiwi, passionfruit or mango",
+     "Icing sugar, for dusting (optional)"
+    ],
+    "steps": [
+     {
+      "t": "Just before serving, whip the cream with the sugar and vanilla to soft peaks.",
+      "in": [
+       "i0",
+       "i1",
+       "i2"
+      ]
+     },
+     {
+      "t": "If the top of the shell is domed, crack it in gently to make room. Pile on the cream, then the fruit, then a dusting of icing sugar. Slice like a cake.",
+      "in": [
+       "s0",
+       "p0",
+       "i3",
+       "i4"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "The cooled shell keeps airtight in a cool, dry place for 2–3 days, though the soft centre sinks by about a third on day 2. Top it right before serving; the cream softens the shell.",
+   "Leftovers keep 3 days in the fridge.",
+   "Source: https://www.recipetineats.com/pavlova-recipe/"
+  ],
+  "bake": {
+   "temp": 110,
+   "unit": "C",
+   "min": 90,
+   "max": 90
+  }
+ },
+ {
   "id": "cookies-cream-cake",
   "title": "Cookies & Cream Cake",
   "category": "Cakes",
@@ -517,6 +783,96 @@
    "max": 35,
    "pan": "rect-13x9",
    "count": 1
+  }
+ },
+ {
+  "id": "cookies-and-cream-cookies",
+  "title": "Cookies-and-Cream Cookies",
+  "category": "Cookies",
+  "serves": "24 cookies",
+  "from": "Eric Kim, NYT Cooking",
+  "parts": [
+   {
+    "ingredients": [
+     "175 g (¾ cup + 2 Tbsp) granulated sugar",
+     "½ cup (113 g) unsalted butter, softened",
+     "1 large egg, room temperature",
+     "2 tsp vanilla extract",
+     "½ tsp Morton kosher salt or ¾ tsp Diamond Crystal",
+     "1½ cups (185 g) all-purpose flour, plus more for dusting",
+     "½ tsp baking powder",
+     "140 g Oreos (12 regular or 10 Double Stuf)"
+    ],
+    "steps": [
+     {
+      "t": "Whisk the sugar, butter, egg, vanilla and salt by hand for at least 3 minutes, until pale and fluffy.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3",
+       "i4"
+      ]
+     },
+     {
+      "t": "Mix the flour and baking powder in a second bowl.",
+      "in": [
+       "i5",
+       "i6"
+      ]
+     },
+     {
+      "t": "Fold the dry mix into the butter mixture only until shaggy, with a few dry streaks left.",
+      "in": [
+       "s0",
+       "s1"
+      ]
+     },
+     {
+      "t": "Break the Oreos into rough quarters over the bowl and fold them in gently.",
+      "in": [
+       "s2",
+       "i7"
+      ]
+     },
+     {
+      "t": "On floured parchment, form a 12-inch log with four flat 2-inch sides. Wrap and chill until fully firm, 3–4 hours.",
+      "in": [
+       "s3"
+      ]
+     },
+     {
+      "t": "Heat the oven to 325°F with racks in the upper and lower thirds. Line two sheet pans. Cut the log into ½-inch slices and space them out.",
+      "in": [
+       "s4"
+      ]
+     },
+     {
+      "t": "Bake about 15 minutes, swapping and turning the pans halfway, until the edges are lightly golden and the tops look dry. They will seem underdone.",
+      "in": [
+       "s5"
+      ]
+     },
+     {
+      "t": "Trim the edges straight while the cookies are hot.",
+      "in": [
+       "s6"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Keeps 3 days airtight; best warm.",
+   "Source: https://www.yahoo.com/lifestyle/food-drink/articles/cookies-cream-cookies-200213795.html"
+  ],
+  "bake": {
+   "temp": 325,
+   "unit": "F",
+   "min": 15,
+   "max": 15,
+   "pan": "sheet",
+   "count": 2
   }
  },
  {
@@ -785,6 +1141,126 @@
   ]
  },
  {
+  "id": "marshmallow-surprise-hot-cocoa-cookies",
+  "title": "Marshmallow Surprise Hot Cocoa Cookies",
+  "category": "Cookies",
+  "serves": "20–22 cookies",
+  "from": "Sally's Baking Addiction",
+  "parts": [
+   {
+    "title": "Dough",
+    "ingredients": [
+     "½ cup (113 g) unsalted butter, softened",
+     "½ cup (100 g) granulated sugar",
+     "½ cup (100 g) packed light or dark brown sugar",
+     "1 large egg, room temperature",
+     "1 tsp vanilla extract",
+     "1½ cups (188 g) all-purpose flour, spooned and levelled",
+     "⅓ cup (27 g) natural unsweetened cocoa powder",
+     "¼ cup (40 g) dry hot cocoa mix, without mini marshmallows",
+     "1 tsp baking soda",
+     "⅛ tsp salt",
+     "2 tsp milk, any kind"
+    ],
+    "steps": [
+     {
+      "t": "Cream the butter and both sugars, then beat in the egg and vanilla.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3",
+       "i4"
+      ]
+     },
+     {
+      "t": "Whisk the flour, cocoa, hot cocoa mix, baking soda and salt.",
+      "in": [
+       "i5",
+       "i6",
+       "i7",
+       "i8",
+       "i9"
+      ]
+     },
+     {
+      "t": "Add the dry mix to the butter mixture, then beat in the milk. The dough is thick and sticky.",
+      "in": [
+       "s0",
+       "s1",
+       "i10"
+      ]
+     },
+     {
+      "t": "Cover and chill at least 2 hours (up to 3 days).",
+      "in": [
+       "s2"
+      ]
+     },
+     {
+      "t": "Heat the oven to 350°F and line sheets. Roll heaping tablespoons (about 25 g) into balls, 2–3 inches apart.",
+      "in": [
+       "s3"
+      ]
+     },
+     {
+      "t": "Bake 10 minutes.",
+      "in": [
+       "s4"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Topping",
+    "ingredients": [
+     "10–11 large marshmallows, halved",
+     "8 oz (226 g) semi-sweet baking chocolate, finely chopped (bars, not chips)"
+    ],
+    "steps": [
+     {
+      "t": "Press a marshmallow half, cut side down, onto each cookie and bake 2 minutes more. Flatten the marshmallows gently with a spoon.",
+      "in": [
+       "p0",
+       "i0"
+      ]
+     },
+     {
+      "t": "Cool 10 minutes on the sheet, then move to a rack.",
+      "in": [
+       "s0"
+      ]
+     },
+     {
+      "t": "Microwave the chocolate in 20-second bursts, stirring, until smooth.",
+      "in": [
+       "i1"
+      ]
+     },
+     {
+      "t": "Spoon the chocolate over each marshmallow. It sets in 30–60 minutes.",
+      "in": [
+       "s1",
+       "s2"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Keeps 1 week at room temperature. Dough balls or baked cookies freeze up to 3 months.",
+   "Source: https://sallysbakingaddiction.com/marshmallow-surprise-hot-cocoa-cookies/"
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 12,
+   "max": 12,
+   "pan": "sheet",
+   "count": 1
+  }
+ },
+ {
   "id": "meat-marinade",
   "title": "Meat Marinade",
   "category": "Sauces & Marinades",
@@ -907,6 +1383,73 @@
   ]
  },
  {
+  "id": "peanut-butter-marshmallow-squares",
+  "title": "Peanut Butter Marshmallow Squares",
+  "category": "Bars & Squares",
+  "serves": "About 20 squares",
+  "from": "Basics with Bails",
+  "pre": [
+   "Line an 8 × 8 or 9 × 9 inch pan with parchment."
+  ],
+  "parts": [
+   {
+    "ingredients": [
+     "1 bag (300 g) butterscotch chips",
+     "1 cup (260 g) peanut butter, creamy or crunchy (creamy is best; natural, oily peanut butter may not set)",
+     "½ cup (113 g) butter, salted or unsalted",
+     "1 bag (250 g) rainbow mini marshmallows (white minis work too)",
+     "1 tsp vanilla extract"
+    ],
+    "steps": [
+     {
+      "t": "Put the bag of marshmallows in the freezer for 10–15 minutes, no longer, or the warm mix can seize. (The author has since suggested 5–10 minutes.)",
+      "in": [
+       "i3"
+      ]
+     },
+     {
+      "t": "Melt the butterscotch chips, peanut butter and butter in a medium pot over low heat, stirring until smooth. High heat makes butterscotch grainy.",
+      "in": [
+       "i0",
+       "i1",
+       "i2"
+      ]
+     },
+     {
+      "t": "Take it off the heat and let it cool until you can comfortably hold your hand on the bottom of the pot.",
+      "in": [
+       "s1"
+      ]
+     },
+     {
+      "t": "Stir in the vanilla, then quickly fold in the cold marshmallows.",
+      "in": [
+       "s2",
+       "i4",
+       "s0"
+      ]
+     },
+     {
+      "t": "Spread into the pan and press it level.",
+      "in": [
+       "s3"
+      ]
+     },
+     {
+      "t": "Chill until firm, about 1 hour. Lift out by the parchment and cut into squares.",
+      "in": [
+       "s4"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Keeps 1 week in the fridge or 3 months in the freezer; the author likes them straight from the freezer.",
+   "Source: https://basicswithbails.com/popular/baking/easy-peanut-butter-marshmallow-squares/"
+  ]
+ },
+ {
   "id": "potato-casserole",
   "title": "Potato Casserole",
   "category": "Casseroles",
@@ -955,6 +1498,259 @@
    "min": 60,
    "max": 60,
    "pan": "rect-13x9",
+   "count": 1
+  }
+ },
+ {
+  "id": "red-velvet-crinkle-cookies",
+  "title": "Red Velvet Crinkle Cookies",
+  "category": "Cookies",
+  "serves": "24 cookies",
+  "from": "Broma Bakery",
+  "pre": [
+   "Heat the oven to 350°F and line a sheet with parchment."
+  ],
+  "parts": [
+   {
+    "ingredients": [
+     "½ cup (113 g) unsalted butter, softened",
+     "¾ cup (160 g) packed light brown sugar",
+     "½ cup (100 g) granulated sugar",
+     "2 large eggs, room temperature",
+     "2 tsp vanilla extract",
+     "½ tsp red food colouring (professional gel; grocery-store gel or liquid needs more)",
+     "2 cups (250 g) all-purpose flour",
+     "⅓ cup (28 g) cocoa powder",
+     "1½ tsp baking powder",
+     "½ tsp salt",
+     "For rolling: ½ cup (100 g) granulated sugar and ½ cup (60 g) icing sugar, in separate bowls"
+    ],
+    "steps": [
+     {
+      "t": "Cream the butter with both sugars. Beat in the eggs one at a time, then the vanilla and red colouring.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3",
+       "i4",
+       "i5"
+      ]
+     },
+     {
+      "t": "Sift the flour, cocoa, baking powder and salt together.",
+      "in": [
+       "i6",
+       "i7",
+       "i8",
+       "i9"
+      ]
+     },
+     {
+      "t": "Mix the dry ingredients into the butter mixture.",
+      "in": [
+       "s0",
+       "s1"
+      ]
+     },
+     {
+      "t": "Scoop 1 oz balls. Roll each in granulated sugar, then coat well in icing sugar. Set 1 inch apart.",
+      "in": [
+       "s2",
+       "i10"
+      ]
+     },
+     {
+      "t": "{bake}, until puffed and cracked but still a little gooey in the middle. Cool.",
+      "in": [
+       "s3"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Don't chill the dough. If you make it ahead, let it sit out about an hour before scooping.",
+   "Source: https://bromabakery.com/red-velvet-crinkle-cookies/"
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 10,
+   "max": 10,
+   "pan": "sheet",
+   "count": 1
+  }
+ },
+ {
+  "id": "salted-butter-chocolate-chunk-shortbread",
+  "title": "Salted Butter Chocolate Chunk Shortbread",
+  "category": "Cookies",
+  "serves": "24 cookies",
+  "from": "Alison Roman",
+  "pre": [
+   "Line one or two rimmed baking sheets with parchment."
+  ],
+  "parts": [
+   {
+    "ingredients": [
+     "255 g (1 cup + 2 Tbsp) cold salted butter, in ½-inch pieces",
+     "½ cup (100 g) granulated sugar",
+     "¼ cup (55 g) packed light brown sugar",
+     "1 tsp vanilla extract",
+     "2¼ cups (281 g) all-purpose flour",
+     "6 oz (170 g) semisweet or bittersweet chocolate, chopped into chunks",
+     "1 large egg, beaten",
+     "About ¼ cup demerara sugar, for rolling",
+     "Flaky sea salt, for sprinkling"
+    ],
+    "steps": [
+     {
+      "t": "Beat the butter, both sugars and vanilla for 3–5 minutes, until light and fluffy.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3"
+      ]
+     },
+     {
+      "t": "On low, mix in the flour, then the chocolate.",
+      "in": [
+       "s0",
+       "i4",
+       "i5"
+      ]
+     },
+     {
+      "t": "Halve the dough. Use plastic wrap to roll each half into a log 2 to 2¼ inches across. Chill until completely firm, about 2 hours (up to 1 week; or freeze up to 1 month).",
+      "in": [
+       "s1"
+      ]
+     },
+     {
+      "t": "Heat the oven to 350°F. Brush the logs with beaten egg and roll them in demerara sugar.",
+      "in": [
+       "s2",
+       "i6",
+       "i7"
+      ]
+     },
+     {
+      "t": "Slice into ½-inch rounds, set them 1 inch apart and sprinkle with flaky salt.",
+      "in": [
+       "s3",
+       "i8"
+      ]
+     },
+     {
+      "t": "{bake}, until the edges are just starting to brown.",
+      "in": [
+       "s4"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Keeps 5 days. Use cold butter.",
+   "Source: https://www.alisoneroman.com/recipes/salted-butter-chocolate-chunk-shortbread/"
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 12,
+   "max": 15,
+   "pan": "sheet",
+   "count": 1
+  }
+ },
+ {
+  "id": "soft-chocolate-chip-cookies",
+  "title": "Soft Chocolate Chip Cookies",
+  "category": "Cookies",
+  "serves": "12 cookies (or 9 bigger ones)",
+  "from": "Pinch of Yum",
+  "pre": [
+   "Heat the oven to 350°F."
+  ],
+  "parts": [
+   {
+    "ingredients": [
+     "8 Tbsp (113 g) salted butter",
+     "½ cup (100 g) white sugar (coarse raw cane sugar is suggested)",
+     "¼ cup (53 g) packed light brown sugar",
+     "1 tsp vanilla extract",
+     "1 large egg",
+     "1½ cups (191 g) all-purpose flour",
+     "½ tsp baking soda",
+     "¼ tsp salt, plus a little extra",
+     "¾ cup chocolate chips (a mix of chips and chunks is suggested)"
+    ],
+    "steps": [
+     {
+      "t": "Melt the butter until it's nearly all liquid but not hot.",
+      "in": [
+       "i0"
+      ]
+     },
+     {
+      "t": "Beat the butter with both sugars until creamy.",
+      "in": [
+       "s0",
+       "i1",
+       "i2"
+      ]
+     },
+     {
+      "t": "Add the vanilla and egg and mix on low only until combined. Overbeating the egg makes the cookies stiff.",
+      "in": [
+       "s1",
+       "i3",
+       "i4"
+      ]
+     },
+     {
+      "t": "Add the flour, baking soda and salt and mix until crumbly. Press the crumbs into one ball of dough, then work in the chocolate by hand (a good job for little hands).",
+      "in": [
+       "s2",
+       "i5",
+       "i6",
+       "i7",
+       "i8"
+      ]
+     },
+     {
+      "t": "Roll 12 large balls (or 9 bigger ones) and set them on a cookie sheet.",
+      "in": [
+       "s3"
+      ]
+     },
+     {
+      "t": "{bake}. Take them out while they still look a bit underdone; overbaking makes them dry.",
+      "in": [
+       "s4"
+      ]
+     },
+     {
+      "t": "Leave them on the pan about 30 minutes. They sink and firm up but stay soft.",
+      "in": [
+       "s5"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Store airtight; they stay soft for several days and also freeze.",
+   "Source: https://pinchofyum.com/the-best-soft-chocolate-chip-cookies"
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 9,
+   "max": 11,
+   "pan": "sheet",
    "count": 1
   }
  },
@@ -1026,5 +1822,122 @@
     ]
    }
   ]
+ },
+ {
+  "id": "tiramisu-cookies",
+  "title": "Tiramisu Cookies",
+  "category": "Cookies",
+  "serves": "12 large cookies",
+  "from": "Broma Bakery",
+  "pre": [
+   "Heat the oven to 350°F and line a baking sheet."
+  ],
+  "parts": [
+   {
+    "title": "Cookies",
+    "ingredients": [
+     "½ cup (113 g) unsalted butter, room temperature",
+     "½ cup (107 g) packed light brown sugar",
+     "¼ cup (50 g) granulated sugar",
+     "1 large egg, room temperature",
+     "1 tsp vanilla extract",
+     "1⅔ cups (208 g) all-purpose flour",
+     "¼ cup instant espresso powder",
+     "½ tsp baking soda",
+     "¼ tsp baking powder",
+     "½ tsp salt"
+    ],
+    "steps": [
+     {
+      "t": "Cream the butter and both sugars, then beat in the egg and vanilla.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3",
+       "i4"
+      ]
+     },
+     {
+      "t": "Add the flour, espresso powder, baking soda, baking powder and salt, mixing just until combined.",
+      "in": [
+       "s0",
+       "i5",
+       "i6",
+       "i7",
+       "i8",
+       "i9"
+      ]
+     },
+     {
+      "t": "Scoop with a 1.5 oz scoop, 2 inches apart. {bake}, until the edges are set and the centres still look a little gooey.",
+      "in": [
+       "s1"
+      ]
+     },
+     {
+      "t": "Cool completely on a rack.",
+      "in": [
+       "s2"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mascarpone frosting",
+    "ingredients": [
+     "⅓ cup (80 g) heavy (whipping) cream",
+     "1 cup (120 g) icing sugar",
+     "8 oz (227 g) mascarpone",
+     "1 tsp vanilla extract",
+     "Pinch of salt",
+     "About 1 Tbsp cocoa powder, for dusting"
+    ],
+    "steps": [
+     {
+      "t": "Beat the cream and icing sugar.",
+      "in": [
+       "i0",
+       "i1"
+      ]
+     },
+     {
+      "t": "Add the mascarpone, vanilla and salt. Mix only until combined, or it can split.",
+      "in": [
+       "s0",
+       "i2",
+       "i3",
+       "i4"
+      ]
+     },
+     {
+      "t": "Pipe a spiral onto each cookie.",
+      "in": [
+       "s1",
+       "p0"
+      ]
+     },
+     {
+      "t": "Dust with cocoa just before serving.",
+      "in": [
+       "s2",
+       "i5"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Keep covered in the fridge up to 5 days. Not good for tins or shipping.",
+   "Source: https://bromabakery.com/tiramisu-cookies/"
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 13,
+   "max": 14,
+   "pan": "sheet",
+   "count": 1
+  }
  }
 ]

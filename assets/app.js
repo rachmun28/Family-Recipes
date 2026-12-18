@@ -236,7 +236,7 @@ function fmtIng(raw, scale = 1, mode = S.units) {
   } else {
     primary = original();
     // the recipe already gives the other measure ("3/4 cup (170g) butter"), so don't add a second one
-    if (/^\s*\([^)]*\d\s*(g|kg|ml|l|oz|cups?|tbsp|tablespoons?)\b/i.test(p.rest)) alt = null;
+    if (/^\s*\([^)]*[\d½⅓⅔¼¾⅛⅜⅝⅞⅕]\s*(g|kg|ml|l|oz|cups?|tbsp|tablespoons?|tsp|teaspoons?)\b/i.test(p.rest)) alt = null;
     else if (dim === 'vol') alt = metricSrc ? amt('us') : ((dens && !dens.liquid) ? amt('g') : amt('ml'));
     else alt = metricSrc ? (dens ? (dens.liquid ? amt('us') : amt('us')) : amt('oz')) : amt('g');
   }
@@ -364,7 +364,12 @@ function bakeText(recipe, ctx) {
 }
 function stepHtml(t, recipe, ctx) {
   let h = tempify(esc(t));
-  h = h.replace(/\{bake\}/g, () => bakeText(recipe, ctx));
+  // "{bake}, until golden." starts a sentence, so it reads "Bake 350°F …"; a card's bare "{bake}" stays lowercase
+  const sentence = String(t).trim() !== '{bake}';
+  h = h.replace(/\{bake\}/g, (m, at) => {
+    const txt = bakeText(recipe, ctx);
+    return sentence && /(^\s*|[.!?]\s+)$/.test(h.slice(0, at)) ? txt.charAt(0).toUpperCase() + txt.slice(1) : txt;
+  });
   return h;
 }
 
