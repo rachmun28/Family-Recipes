@@ -1042,6 +1042,102 @@
   }
  },
  {
+  "id": "gingerbread-cookies",
+  "title": "Gingerbread Cookies",
+  "category": "Cookies",
+  "serves": "24 cookies (4-inch)",
+  "from": "Sally's Baking Addiction",
+  "parts": [
+   {
+    "ingredients": [
+     "3½ cups (440 g) all-purpose flour, spooned and levelled, plus more for rolling",
+     "1 teaspoon baking soda",
+     "½ teaspoon salt",
+     "1 tablespoon ground ginger",
+     "1 tablespoon ground cinnamon",
+     "½ teaspoon ground allspice (no allspice? see the swaps in the notes)",
+     "½ teaspoon ground cloves",
+     "10 tablespoons (142 g) unsalted butter, softened to room temperature",
+     "¾ cup (150 g) packed brown sugar, light or dark",
+     "⅔ cup (226 g / 160 ml) unsulphured or dark molasses (not blackstrap)",
+     "1 large egg, room temperature",
+     "1 teaspoon pure vanilla extract"
+    ],
+    "steps": [
+     {
+      "t": "Whisk the flour, baking soda, salt and spices together. Set aside.",
+      "in": [
+       "i0",
+       "i1",
+       "i2",
+       "i3",
+       "i4",
+       "i5",
+       "i6"
+      ]
+     },
+     {
+      "t": "Beat the butter until smooth. Add the brown sugar and molasses and beat until creamy, then beat in the egg and vanilla, scraping down the bowl as needed.",
+      "in": [
+       "i7",
+       "i8",
+       "i9",
+       "i10",
+       "i11"
+      ]
+     },
+     {
+      "t": "On low speed, mix the dry ingredients into the wet. The dough will be thick and a little sticky.",
+      "in": [
+       "s0",
+       "s1"
+      ]
+     },
+     {
+      "t": "Halve the dough, flatten each half into a disc and wrap tightly. Chill at least 3 hours, up to 3 days. Don't skip this.",
+      "in": [
+       "s2"
+      ]
+     },
+     {
+      "t": "Heat the oven to 350°F and line baking sheets. On a well-floured surface, roll one disc about ¼ inch thick. Cut shapes, set them 1 inch apart and re-roll the scraps. Chill the cut cookies while you roll the second disc.",
+      "in": [
+       "s3"
+      ]
+     },
+     {
+      "t": "{bake} (about 9 minutes for cutters smaller than 4 inches), turning the pan if your oven has hot spots. Bake longer for crunchier cookies.",
+      "in": [
+       "s4"
+      ]
+     },
+     {
+      "t": "Cool 5 minutes on the pan, then move to a rack. Decorate only once completely cool.",
+      "in": [
+       "s5"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "No allspice? Allspice tastes like cinnamon, cloves and nutmeg together. For the ½ teaspoon, use any of these: ¼ tsp nutmeg plus ¼ tsp cinnamon (the closest match); ½ tsp pumpkin pie spice; ½ tsp nutmeg on its own; or ¼ tsp nutmeg plus a pinch more cloves. Or leave it out: the ginger, cinnamon and cloves still carry the flavour.",
+   "Ice with easy cookie icing, royal icing or decorating buttercream.",
+   "Keeps about 1 week covered at room temperature. Baked cookies, iced or not, freeze up to 3 months. Wrapped dough discs freeze up to 3 months too; thaw them overnight in the fridge before rolling.",
+   "Not sturdy enough for a gingerbread house.",
+   "Treacle or golden syrup can stand in for molasses, though the flavour will be different.",
+   "Source: https://sallysbakingaddiction.com/best-gingerbread-cookies/"
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 10,
+   "max": 11,
+   "pan": "sheet",
+   "count": 1
+  }
+ },
+ {
   "id": "instant-pot-beef-stew",
   "title": "Instant Pot Beef Stew",
   "category": "Soups & Stews",
