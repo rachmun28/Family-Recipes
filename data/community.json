@@ -1707,6 +1707,94 @@
   }
  },
  {
+  "id": "pumpkin-shortbread-dessert",
+  "title": "Pumpkin Shortbread Dessert",
+  "category": "Desserts",
+  "serves": "15",
+  "from": "Edie DeSpain, Logan, Utah (Taste of Home)",
+  "parts": [
+   {
+    "ingredients": [
+     "1/4 cup sugar (for the crust)",
+     "1-1/2 cups all-purpose flour",
+     "1/2 cup cold butter",
+     "4 large eggs, lightly beaten",
+     "1 can (29 ounces) solid-pack pumpkin",
+     "1 teaspoon salt",
+     "1 teaspoon ground cinnamon",
+     "1 teaspoon ground ginger",
+     "1/2 teaspoon ground cloves",
+     "1-1/2 cups sugar (for the filling)",
+     "2 cans (12 ounces each) evaporated milk",
+     "Whipped cream and additional ground cinnamon, optional"
+    ],
+    "steps": [
+     {
+      "t": "Combine the 1/4 cup sugar and the flour. Cut in the butter until the mixture looks like coarse crumbs. Press into an ungreased 13x9-in. baking pan.",
+      "in": [
+       "i0",
+       "i1",
+       "i2"
+      ]
+     },
+     {
+      "t": "In another bowl, combine the eggs, pumpkin, salt, spices and the remaining sugar. Stir in the evaporated milk.",
+      "in": [
+       "i3",
+       "i4",
+       "i5",
+       "i6",
+       "i7",
+       "i8",
+       "i9",
+       "i10"
+      ]
+     },
+     {
+      "t": "Pour the filling over the crust.",
+      "in": [
+       "s0",
+       "s1"
+      ]
+     },
+     {
+      "t": "Bake at 425°F for 15 minutes. Reduce the heat to 350°F and bake 50–55 minutes longer, until the filling is set.",
+      "in": [
+       "s2"
+      ]
+     },
+     {
+      "t": "Cool on a wire rack. Cover and refrigerate overnight.",
+      "in": [
+       "s3"
+      ]
+     },
+     {
+      "t": "Cut into 15 squares. If you like, top with whipped cream and a sprinkle of cinnamon.",
+      "in": [
+       "s4",
+       "i11"
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "The recipe lists the sugar as 1-3/4 cups, divided: 1/4 cup goes in the crust and the rest in the filling.",
+   "Solid-pack pumpkin is plain pumpkin purée, not pumpkin pie filling. In Canada, a 796 mL can is the 28–29 oz size, and 354 mL cans of evaporated milk are the 12 oz size.",
+   "Bakes 65–70 minutes in all: 15 minutes at 425°F, then 50–55 at 350°F. Prep 15 minutes, plus chilling overnight.",
+   "The family that shared it prefers this to pumpkin pie, and it feeds a crowd in one pan."
+  ],
+  "bake": {
+   "temp": 350,
+   "unit": "F",
+   "min": 65,
+   "max": 70,
+   "pan": "rect-13x9",
+   "count": 1
+  }
+ },
+ {
   "id": "red-velvet-crinkle-cookies",
   "title": "Red Velvet Crinkle Cookies",
   "category": "Cookies",
